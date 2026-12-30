@@ -1,0 +1,104 @@
+model,nli_id,lemma,cls,premise,hypothesis,expected,lp_True,lp_False,lp_Unknown,p_True,p_False,p_Unknown,pred,correct,binary_correct
+Qwen/Qwen2.5-7B-Instruct,nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,-0.4742,-10.2242,-0.9742,0.6224,0.0,0.3775,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,-0.0012,-16.2512,-6.7512,0.9988,0.0,0.0012,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,-2.127,-11.127,-0.127,0.1192,0.0,0.8808,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,-0.826,-10.826,-0.576,0.4378,0.0,0.5622,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,-0.0,-16.75,-10.125,1.0,0.0,0.0,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,-0.387,-10.262,-1.137,0.6792,0.0,0.3208,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:unbutton,unbutton,accomplishment,The kid was unbuttoning his coat.,The kid unbuttoned his coat.,Unknown,-5.8778,-12.2528,-0.0028,0.0028,0.0,0.9972,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,-0.0006,-14.6256,-7.5006,0.9994,0.0,0.0006,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,-0.0789,-12.7039,-2.5789,0.9241,0.0,0.0759,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,-0.0001,-16.6251,-10.0001,1.0,0.0,0.0,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,-0.8261,-9.5761,-0.5761,0.4378,0.0001,0.5621,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,-3.0486,-11.7986,-0.0486,0.0474,0.0,0.9526,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,-0.0002,-15.0002,-8.7502,0.9998,0.0,0.0002,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,-0.0298,-14.2798,-3.5298,0.9707,0.0,0.0293,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,-0.0067,-13.6317,-5.0067,0.9933,0.0,0.0067,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,-0.0002,-17.0002,-8.5002,0.9998,0.0,0.0002,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,-0.0019,-13.8769,-6.2519,0.9981,0.0,0.0019,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,-0.0015,-15.7515,-6.5015,0.9985,0.0,0.0015,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,-0.9741,-11.2241,-0.4741,0.3775,0.0,0.6225,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:muster,muster,accomplishment,The candidate was mustering the votes.,The candidate mustered the votes.,Unknown,-0.0004,-16.6254,-7.7504,0.9996,0.0,0.0004,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,-0.6932,-11.5682,-0.6932,0.5,0.0,0.5,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,-0.0298,-14.1548,-3.5298,0.9707,0.0,0.0293,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,-13.2501,-12.2501,-0.0001,0.0,0.0,1.0,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,-0.062,-12.437,-2.812,0.9399,0.0,0.0601,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,-2.812,-11.812,-0.062,0.0601,0.0,0.9399,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:knit,knit,accomplishment,Grandma was knitting the sweater.,Grandma knitted the sweater.,Unknown,-0.0015,-15.1265,-6.5015,0.9985,0.0,0.0015,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,-0.0381,-14.7881,-3.2881,0.9627,0.0,0.0373,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,-5.2553,-11.8803,-0.0053,0.0052,0.0,0.9948,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,-0.0002,-17.7502,-8.5002,0.9998,0.0,0.0002,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,-0.0001,-16.7501,-9.2501,0.9999,0.0,0.0001,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,-0.0381,-12.2881,-3.2881,0.9627,0.0,0.0373,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,-10.8751,-11.6251,-0.0001,0.0,0.0,1.0,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,-0.1604,-9.1604,-1.9104,0.8519,0.0001,0.148,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,-0.0,-15.625,-10.375,1.0,0.0,0.0,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,-7.7505,-9.8755,-0.0005,0.0004,0.0001,0.9995,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,-8.3753,-11.1253,-0.0003,0.0002,0.0,0.9998,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,-0.0002,-16.7502,-8.6252,0.9998,0.0,0.0002,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,-0.0,-19.0,-12.375,1.0,0.0,0.0,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:disperse,disperse,accomplishment,The police were dispersing the protestors.,The police dispersed the protestors.,Unknown,-0.0015,-15.0015,-6.5015,0.9985,0.0,0.0015,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,-0.0,-17.625,-11.75,1.0,0.0,0.0,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,-3.6514,-12.2764,-0.0264,0.026,0.0,0.974,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,-13.75,-11.875,-0.0,0.0,0.0,1.0,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,-0.0001,-15.1251,-9.2501,0.9999,0.0,0.0001,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,-0.0,-18.125,-10.5,1.0,0.0,0.0,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:untangle,untangle,accomplishment,The kid was untangling his shoelaces.,The kid untangled his shoelaces.,Unknown,-10.6251,-13.5001,-0.0001,0.0,0.0,1.0,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,-0.0003,-16.0003,-8.2503,0.9997,0.0,0.0003,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,-12.75,-11.875,-0.0,0.0,0.0,1.0,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,-0.0007,-18.0007,-7.2507,0.9993,0.0,0.0007,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,-9.1252,-11.6252,-0.0002,0.0001,0.0,0.9999,Unknown,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,-0.0182,-14.2682,-4.0182,0.982,0.0,0.018,True,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,-0.0,-19.75,-13.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,-0.0,-18.625,-11.5,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,-0.0,-17.375,-11.375,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,-0.0,-18.875,-10.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,-0.0,-19.375,-13.75,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:scrutinize,scrutinize,activity,He was scrutinizing his husband.,He scrutinized his husband.,True,-0.0004,-16.7504,-7.7504,0.9996,0.0,0.0004,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,-0.0,-17.875,-11.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,-0.0,-18.75,-11.375,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,-0.0789,-16.2039,-2.5789,0.9241,0.0,0.0759,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,-1.1369,-11.6369,-0.3869,0.3208,0.0,0.6792,Unknown,0,0
+Qwen/Qwen2.5-7B-Instruct,nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,-0.0,-17.5,-10.25,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,-0.0,-20.25,-16.25,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,-0.0,-16.875,-10.5,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,-0.0052,-15.0052,-5.2552,0.9948,0.0,0.0052,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,-0.0,-18.625,-11.625,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:surf,surf,activity,He was surfing.,He surfed.,True,-0.0052,-16.8802,-5.2552,0.9948,0.0,0.0052,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,-0.0,-17.125,-11.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:gargle,gargle,activity,He was gargling his throat.,He gargled his throat.,True,-0.0,-16.125,-10.25,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:pester,pester,activity,She was pestering her mother.,She pestered her mother.,True,-0.0,-18.125,-11.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,-0.0001,-16.6251,-9.7501,0.9999,0.0,0.0001,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,-0.0015,-16.6265,-6.5015,0.9985,0.0,0.0015,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,-0.0002,-16.6252,-8.5002,0.9998,0.0,0.0002,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,-0.0,-18.5,-13.625,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:pamper,pamper,activity,She was pampering her boss.,She pampered her boss.,True,-0.0,-18.5,-11.5,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,-0.0,-18.0,-10.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:dance,dance,activity,She was dancing.,She danced.,True,-0.0052,-16.8802,-5.2552,0.9948,0.0,0.0052,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,-0.0,-19.5,-15.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:mourn,mourn,activity,She was mourning her lost fortune.,She mourned her lost fortune.,True,-0.0001,-16.1251,-9.6251,0.9999,0.0,0.0001,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,-0.0001,-18.2501,-9.7501,0.9999,0.0,0.0001,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,-0.0004,-15.7504,-7.7504,0.9996,0.0,0.0004,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,-0.0052,-16.0052,-5.2552,0.9948,0.0,0.0052,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:work,work,activity,He was working.,He worked.,True,-0.0111,-17.6361,-4.5111,0.989,0.0,0.011,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,-0.0001,-16.8751,-9.0001,0.9999,0.0,0.0001,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,-0.0001,-16.0001,-9.7501,0.9999,0.0,0.0001,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,-0.0,-17.5,-10.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,-0.0,-19.625,-12.25,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,-0.0,-19.25,-15.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:tease,tease,activity,She was teasing her brother.,She teased her brother.,True,-0.0,-19.875,-12.875,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,-0.0,-18.375,-14.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,-0.0,-16.875,-11.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:chat,chat,activity,They were chatting.,They chatted.,True,-0.0019,-17.6269,-6.2519,0.9981,0.0,0.0019,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,-0.0003,-15.6253,-8.2503,0.9997,0.0,0.0003,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:meander,meander,activity,They were meandering around.,They meandered around.,True,-0.0009,-14.8759,-7.0009,0.9991,0.0,0.0009,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,-0.0,-17.125,-11.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:praise,praise,activity,She was praising their performance.,She praised their performance.,True,-0.0,-17.625,-12.5,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:jog,jog,activity,He was jogging.,He jogged.,True,-0.0004,-17.2504,-7.7504,0.9996,0.0,0.0004,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,-0.0052,-15.5052,-5.2552,0.9948,0.0,0.0052,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,-0.0,-18.125,-13.25,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,-0.0001,-14.8751,-9.0001,0.9999,0.0,0.0001,True,1,1
+Qwen/Qwen2.5-7B-Instruct,nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,-0.0025,-13.2525,-6.0025,0.9975,0.0,0.0025,True,1,1
+Qwen/Qwen2.5-7B-Instruct,obv_nli:1,,check,The man was reading a newspaper.,The man was reading a newspaper.,True,-0.0,-17.75,-14.375,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,obv_nli:2,,check,Two dogs were barking.,Some dogs were barking.,True,-0.0,-21.375,-15.0,1.0,0.0,0.0,True,1,1
+Qwen/Qwen2.5-7B-Instruct,obv_nli:3,,check,The door was locked.,The door was not locked.,False,-17.5,-0.0,-11.125,0.0,1.0,0.0,False,1,1

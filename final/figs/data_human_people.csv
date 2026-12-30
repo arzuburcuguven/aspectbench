@@ -1,0 +1,7 @@
+form,cond,in,eq,for
+past,bare,65.5,27.4,7.1
+past,bare_fr,54.3,21.3,24.4
+past,rc,62.2,23.2,14.6
+prog,bare,2.4,6.0,91.6
+prog,bare_fr,4.1,12.9,82.9
+prog,rc,6.5,8.3,85.1

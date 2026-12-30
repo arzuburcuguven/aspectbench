@@ -1,0 +1,181 @@
+model,form,cond,in,eq,for,label
+Apertus-70B-2509,past,bare,72.0,12.0,16.0,Apertus 70B
+Apertus-70B-2509,past,bare_fr,32.0,20.0,48.0,Apertus 70B
+Apertus-70B-2509,past,rc,54.0,8.0,38.0,Apertus 70B
+Apertus-70B-2509,prog,bare,18.0,24.0,58.0,Apertus 70B
+Apertus-70B-2509,prog,bare_fr,38.0,12.0,50.0,Apertus 70B
+Apertus-70B-2509,prog,rc,16.0,16.0,68.0,Apertus 70B
+Apertus-70B-Instruct-2509,past,bare,72.0,10.0,18.0,Apertus 70B it
+Apertus-70B-Instruct-2509,past,bare_fr,6.0,16.0,78.0,Apertus 70B it
+Apertus-70B-Instruct-2509,past,rc,50.0,18.0,32.0,Apertus 70B it
+Apertus-70B-Instruct-2509,prog,bare,20.0,14.0,66.0,Apertus 70B it
+Apertus-70B-Instruct-2509,prog,bare_fr,12.0,12.0,76.0,Apertus 70B it
+Apertus-70B-Instruct-2509,prog,rc,20.0,8.0,72.0,Apertus 70B it
+Apertus-8B-2509,past,bare,76.0,14.0,10.0,Apertus 8B
+Apertus-8B-2509,past,bare_fr,34.0,22.0,44.0,Apertus 8B
+Apertus-8B-2509,past,rc,64.0,10.0,26.0,Apertus 8B
+Apertus-8B-2509,prog,bare,38.0,18.0,44.0,Apertus 8B
+Apertus-8B-2509,prog,bare_fr,42.0,4.0,54.0,Apertus 8B
+Apertus-8B-2509,prog,rc,24.0,14.0,62.0,Apertus 8B
+Apertus-8B-Instruct-2509,past,bare,80.0,6.0,14.0,Apertus 8B it
+Apertus-8B-Instruct-2509,past,bare_fr,84.0,8.0,8.0,Apertus 8B it
+Apertus-8B-Instruct-2509,past,rc,66.0,12.0,22.0,Apertus 8B it
+Apertus-8B-Instruct-2509,prog,bare,36.0,20.0,44.0,Apertus 8B it
+Apertus-8B-Instruct-2509,prog,bare_fr,90.0,6.0,4.0,Apertus 8B it
+Apertus-8B-Instruct-2509,prog,rc,20.0,12.0,68.0,Apertus 8B it
+DeepSeek-R1-Distill-Qwen-1.5B,past,bare,42.0,12.0,46.0,R1-Distill 1.5B
+DeepSeek-R1-Distill-Qwen-1.5B,past,bare_fr,30.0,18.0,52.0,R1-Distill 1.5B
+DeepSeek-R1-Distill-Qwen-1.5B,past,rc,32.0,12.0,56.0,R1-Distill 1.5B
+DeepSeek-R1-Distill-Qwen-1.5B,prog,bare,14.0,8.0,78.0,R1-Distill 1.5B
+DeepSeek-R1-Distill-Qwen-1.5B,prog,bare_fr,12.0,14.0,74.0,R1-Distill 1.5B
+DeepSeek-R1-Distill-Qwen-1.5B,prog,rc,16.0,4.0,80.0,R1-Distill 1.5B
+DeepSeek-R1-Distill-Qwen-14B,past,bare,76.0,8.0,16.0,R1-Distill 14B
+DeepSeek-R1-Distill-Qwen-14B,past,bare_fr,32.0,12.0,56.0,R1-Distill 14B
+DeepSeek-R1-Distill-Qwen-14B,past,rc,58.0,18.0,24.0,R1-Distill 14B
+DeepSeek-R1-Distill-Qwen-14B,prog,bare,20.0,10.0,70.0,R1-Distill 14B
+DeepSeek-R1-Distill-Qwen-14B,prog,bare_fr,10.0,6.0,84.0,R1-Distill 14B
+DeepSeek-R1-Distill-Qwen-14B,prog,rc,20.0,12.0,68.0,R1-Distill 14B
+DeepSeek-R1-Distill-Qwen-32B,past,bare,82.0,10.0,8.0,R1-Distill 32B
+DeepSeek-R1-Distill-Qwen-32B,past,bare_fr,18.0,14.0,68.0,R1-Distill 32B
+DeepSeek-R1-Distill-Qwen-32B,past,rc,66.0,12.0,22.0,R1-Distill 32B
+DeepSeek-R1-Distill-Qwen-32B,prog,bare,10.0,14.0,76.0,R1-Distill 32B
+DeepSeek-R1-Distill-Qwen-32B,prog,bare_fr,8.0,2.0,90.0,R1-Distill 32B
+DeepSeek-R1-Distill-Qwen-32B,prog,rc,20.0,10.0,70.0,R1-Distill 32B
+DeepSeek-R1-Distill-Qwen-7B,past,bare,58.0,8.0,34.0,R1-Distill 7B
+DeepSeek-R1-Distill-Qwen-7B,past,bare_fr,52.0,4.0,44.0,R1-Distill 7B
+DeepSeek-R1-Distill-Qwen-7B,past,rc,48.0,6.0,46.0,R1-Distill 7B
+DeepSeek-R1-Distill-Qwen-7B,prog,bare,16.0,12.0,72.0,R1-Distill 7B
+DeepSeek-R1-Distill-Qwen-7B,prog,bare_fr,22.0,6.0,72.0,R1-Distill 7B
+DeepSeek-R1-Distill-Qwen-7B,prog,rc,14.0,10.0,76.0,R1-Distill 7B
+GLM-4-32B-0414,past,bare,74.0,10.0,16.0,GLM-4 32B it
+GLM-4-32B-0414,past,bare_fr,54.0,6.0,40.0,GLM-4 32B it
+GLM-4-32B-0414,past,rc,62.0,10.0,28.0,GLM-4 32B it
+GLM-4-32B-0414,prog,bare,14.0,10.0,76.0,GLM-4 32B it
+GLM-4-32B-0414,prog,bare_fr,36.0,10.0,54.0,GLM-4 32B it
+GLM-4-32B-0414,prog,rc,12.0,16.0,72.0,GLM-4 32B it
+GLM-4-32B-Base-0414,past,bare,74.0,8.0,18.0,GLM-4 32B
+GLM-4-32B-Base-0414,past,bare_fr,10.0,10.0,80.0,GLM-4 32B
+GLM-4-32B-Base-0414,past,rc,62.0,10.0,28.0,GLM-4 32B
+GLM-4-32B-Base-0414,prog,bare,18.0,18.0,64.0,GLM-4 32B
+GLM-4-32B-Base-0414,prog,bare_fr,14.0,4.0,82.0,GLM-4 32B
+GLM-4-32B-Base-0414,prog,rc,30.0,4.0,66.0,GLM-4 32B
+Llama-3.1-70B,past,bare,78.0,6.0,16.0,Llama-3.1 70B
+Llama-3.1-70B,past,bare_fr,26.0,18.0,56.0,Llama-3.1 70B
+Llama-3.1-70B,past,rc,46.0,12.0,42.0,Llama-3.1 70B
+Llama-3.1-70B,prog,bare,16.0,12.0,72.0,Llama-3.1 70B
+Llama-3.1-70B,prog,bare_fr,32.0,6.0,62.0,Llama-3.1 70B
+Llama-3.1-70B,prog,rc,12.0,18.0,70.0,Llama-3.1 70B
+Llama-3.1-70B-Instruct,past,bare,84.0,2.0,14.0,Llama-3.1 70B it
+Llama-3.1-70B-Instruct,past,bare_fr,50.0,16.0,34.0,Llama-3.1 70B it
+Llama-3.1-70B-Instruct,past,rc,60.0,20.0,20.0,Llama-3.1 70B it
+Llama-3.1-70B-Instruct,prog,bare,18.0,18.0,64.0,Llama-3.1 70B it
+Llama-3.1-70B-Instruct,prog,bare_fr,38.0,20.0,42.0,Llama-3.1 70B it
+Llama-3.1-70B-Instruct,prog,rc,20.0,16.0,64.0,Llama-3.1 70B it
+Llama-3.1-8B,past,bare,80.0,8.0,12.0,Llama-3.1 8B
+Llama-3.1-8B,past,bare_fr,34.0,12.0,54.0,Llama-3.1 8B
+Llama-3.1-8B,past,rc,58.0,18.0,24.0,Llama-3.1 8B
+Llama-3.1-8B,prog,bare,20.0,22.0,58.0,Llama-3.1 8B
+Llama-3.1-8B,prog,bare_fr,36.0,14.0,50.0,Llama-3.1 8B
+Llama-3.1-8B,prog,rc,24.0,10.0,66.0,Llama-3.1 8B
+Llama-3.1-8B-Instruct,past,bare,84.0,4.0,12.0,Llama-3.1 8B it
+Llama-3.1-8B-Instruct,past,bare_fr,8.0,12.0,80.0,Llama-3.1 8B it
+Llama-3.1-8B-Instruct,past,rc,66.0,20.0,14.0,Llama-3.1 8B it
+Llama-3.1-8B-Instruct,prog,bare,32.0,18.0,50.0,Llama-3.1 8B it
+Llama-3.1-8B-Instruct,prog,bare_fr,12.0,6.0,82.0,Llama-3.1 8B it
+Llama-3.1-8B-Instruct,prog,rc,26.0,18.0,56.0,Llama-3.1 8B it
+Llama-3.2-1B,past,bare,82.0,4.0,14.0,Llama-3.2 1B
+Llama-3.2-1B,past,bare_fr,26.0,24.0,50.0,Llama-3.2 1B
+Llama-3.2-1B,past,rc,36.0,18.0,46.0,Llama-3.2 1B
+Llama-3.2-1B,prog,bare,42.0,18.0,40.0,Llama-3.2 1B
+Llama-3.2-1B,prog,bare_fr,36.0,14.0,50.0,Llama-3.2 1B
+Llama-3.2-1B,prog,rc,24.0,16.0,60.0,Llama-3.2 1B
+Llama-3.2-1B-Instruct,past,bare,78.0,4.0,18.0,Llama-3.2 1B it
+Llama-3.2-1B-Instruct,past,bare_fr,18.0,16.0,66.0,Llama-3.2 1B it
+Llama-3.2-1B-Instruct,past,rc,50.0,14.0,36.0,Llama-3.2 1B it
+Llama-3.2-1B-Instruct,prog,bare,64.0,12.0,24.0,Llama-3.2 1B it
+Llama-3.2-1B-Instruct,prog,bare_fr,16.0,16.0,68.0,Llama-3.2 1B it
+Llama-3.2-1B-Instruct,prog,rc,42.0,12.0,46.0,Llama-3.2 1B it
+Llama-3.2-3B,past,bare,80.0,8.0,12.0,Llama-3.2 3B
+Llama-3.2-3B,past,bare_fr,26.0,18.0,56.0,Llama-3.2 3B
+Llama-3.2-3B,past,rc,52.0,20.0,28.0,Llama-3.2 3B
+Llama-3.2-3B,prog,bare,22.0,16.0,62.0,Llama-3.2 3B
+Llama-3.2-3B,prog,bare_fr,38.0,10.0,52.0,Llama-3.2 3B
+Llama-3.2-3B,prog,rc,28.0,8.0,64.0,Llama-3.2 3B
+Llama-3.2-3B-Instruct,past,bare,78.0,14.0,8.0,Llama-3.2 3B it
+Llama-3.2-3B-Instruct,past,bare_fr,32.0,14.0,54.0,Llama-3.2 3B it
+Llama-3.2-3B-Instruct,past,rc,46.0,22.0,32.0,Llama-3.2 3B it
+Llama-3.2-3B-Instruct,prog,bare,42.0,24.0,34.0,Llama-3.2 3B it
+Llama-3.2-3B-Instruct,prog,bare_fr,36.0,10.0,54.0,Llama-3.2 3B it
+Llama-3.2-3B-Instruct,prog,rc,26.0,20.0,54.0,Llama-3.2 3B it
+Qwen2.5-0.5B,past,bare,70.0,8.0,22.0,Qwen2.5 0.5B
+Qwen2.5-0.5B,past,bare_fr,24.0,22.0,54.0,Qwen2.5 0.5B
+Qwen2.5-0.5B,past,rc,40.0,18.0,42.0,Qwen2.5 0.5B
+Qwen2.5-0.5B,prog,bare,44.0,26.0,30.0,Qwen2.5 0.5B
+Qwen2.5-0.5B,prog,bare_fr,20.0,12.0,68.0,Qwen2.5 0.5B
+Qwen2.5-0.5B,prog,rc,24.0,18.0,58.0,Qwen2.5 0.5B
+Qwen2.5-0.5B-Instruct,past,bare,76.0,14.0,10.0,Qwen2.5 0.5B it
+Qwen2.5-0.5B-Instruct,past,bare_fr,4.0,2.0,94.0,Qwen2.5 0.5B it
+Qwen2.5-0.5B-Instruct,past,rc,46.0,28.0,26.0,Qwen2.5 0.5B it
+Qwen2.5-0.5B-Instruct,prog,bare,50.0,14.0,36.0,Qwen2.5 0.5B it
+Qwen2.5-0.5B-Instruct,prog,bare_fr,0.0,2.0,98.0,Qwen2.5 0.5B it
+Qwen2.5-0.5B-Instruct,prog,rc,24.0,14.0,62.0,Qwen2.5 0.5B it
+Qwen2.5-1.5B,past,bare,78.0,6.0,16.0,Qwen2.5 1.5B
+Qwen2.5-1.5B,past,bare_fr,60.0,12.0,28.0,Qwen2.5 1.5B
+Qwen2.5-1.5B,past,rc,40.0,14.0,46.0,Qwen2.5 1.5B
+Qwen2.5-1.5B,prog,bare,42.0,18.0,40.0,Qwen2.5 1.5B
+Qwen2.5-1.5B,prog,bare_fr,48.0,12.0,40.0,Qwen2.5 1.5B
+Qwen2.5-1.5B,prog,rc,24.0,18.0,58.0,Qwen2.5 1.5B
+Qwen2.5-1.5B-Instruct,past,bare,80.0,12.0,8.0,Qwen2.5 1.5B it
+Qwen2.5-1.5B-Instruct,past,bare_fr,100.0,0.0,0.0,Qwen2.5 1.5B it
+Qwen2.5-1.5B-Instruct,past,rc,44.0,24.0,32.0,Qwen2.5 1.5B it
+Qwen2.5-1.5B-Instruct,prog,bare,30.0,22.0,48.0,Qwen2.5 1.5B it
+Qwen2.5-1.5B-Instruct,prog,bare_fr,98.0,2.0,0.0,Qwen2.5 1.5B it
+Qwen2.5-1.5B-Instruct,prog,rc,24.0,12.0,64.0,Qwen2.5 1.5B it
+Qwen2.5-14B,past,bare,86.0,6.0,8.0,Qwen2.5 14B
+Qwen2.5-14B,past,bare_fr,42.0,12.0,46.0,Qwen2.5 14B
+Qwen2.5-14B,past,rc,56.0,6.0,38.0,Qwen2.5 14B
+Qwen2.5-14B,prog,bare,22.0,16.0,62.0,Qwen2.5 14B
+Qwen2.5-14B,prog,bare_fr,50.0,10.0,40.0,Qwen2.5 14B
+Qwen2.5-14B,prog,rc,20.0,14.0,66.0,Qwen2.5 14B
+Qwen2.5-14B-Instruct,past,bare,80.0,2.0,18.0,Qwen2.5 14B it
+Qwen2.5-14B-Instruct,past,bare_fr,54.0,16.0,30.0,Qwen2.5 14B it
+Qwen2.5-14B-Instruct,past,rc,58.0,6.0,36.0,Qwen2.5 14B it
+Qwen2.5-14B-Instruct,prog,bare,14.0,6.0,80.0,Qwen2.5 14B it
+Qwen2.5-14B-Instruct,prog,bare_fr,28.0,16.0,56.0,Qwen2.5 14B it
+Qwen2.5-14B-Instruct,prog,rc,20.0,10.0,70.0,Qwen2.5 14B it
+Qwen2.5-32B,past,bare,84.0,4.0,12.0,Qwen2.5 32B
+Qwen2.5-32B,past,bare_fr,42.0,16.0,42.0,Qwen2.5 32B
+Qwen2.5-32B,past,rc,66.0,12.0,22.0,Qwen2.5 32B
+Qwen2.5-32B,prog,bare,16.0,10.0,74.0,Qwen2.5 32B
+Qwen2.5-32B,prog,bare_fr,36.0,8.0,56.0,Qwen2.5 32B
+Qwen2.5-32B,prog,rc,26.0,16.0,58.0,Qwen2.5 32B
+Qwen2.5-32B-Instruct,past,bare,78.0,4.0,18.0,Qwen2.5 32B it
+Qwen2.5-32B-Instruct,past,bare_fr,38.0,4.0,58.0,Qwen2.5 32B it
+Qwen2.5-32B-Instruct,past,rc,66.0,8.0,26.0,Qwen2.5 32B it
+Qwen2.5-32B-Instruct,prog,bare,16.0,6.0,78.0,Qwen2.5 32B it
+Qwen2.5-32B-Instruct,prog,bare_fr,28.0,6.0,66.0,Qwen2.5 32B it
+Qwen2.5-32B-Instruct,prog,rc,22.0,12.0,66.0,Qwen2.5 32B it
+Qwen2.5-7B,past,bare,78.0,12.0,10.0,Qwen2.5 7B
+Qwen2.5-7B,past,bare_fr,24.0,24.0,52.0,Qwen2.5 7B
+Qwen2.5-7B,past,rc,56.0,16.0,28.0,Qwen2.5 7B
+Qwen2.5-7B,prog,bare,32.0,24.0,44.0,Qwen2.5 7B
+Qwen2.5-7B,prog,bare_fr,52.0,12.0,36.0,Qwen2.5 7B
+Qwen2.5-7B,prog,rc,22.0,20.0,58.0,Qwen2.5 7B
+Qwen2.5-7B-Instruct,past,bare,82.0,10.0,8.0,Qwen2.5 7B it
+Qwen2.5-7B-Instruct,past,bare_fr,34.0,2.0,64.0,Qwen2.5 7B it
+Qwen2.5-7B-Instruct,past,rc,66.0,8.0,26.0,Qwen2.5 7B it
+Qwen2.5-7B-Instruct,prog,bare,36.0,16.0,48.0,Qwen2.5 7B it
+Qwen2.5-7B-Instruct,prog,bare_fr,28.0,6.0,66.0,Qwen2.5 7B it
+Qwen2.5-7B-Instruct,prog,rc,34.0,6.0,60.0,Qwen2.5 7B it
+glm-4-9b-chat-hf,past,bare,70.0,12.0,18.0,GLM-4 9B it
+glm-4-9b-chat-hf,past,bare_fr,44.0,8.0,48.0,GLM-4 9B it
+glm-4-9b-chat-hf,past,rc,48.0,12.0,40.0,GLM-4 9B it
+glm-4-9b-chat-hf,prog,bare,26.0,12.0,62.0,GLM-4 9B it
+glm-4-9b-chat-hf,prog,bare_fr,32.0,12.0,56.0,GLM-4 9B it
+glm-4-9b-chat-hf,prog,rc,32.0,10.0,58.0,GLM-4 9B it
+glm-4-9b-hf,past,bare,76.0,8.0,16.0,GLM-4 9B
+glm-4-9b-hf,past,bare_fr,32.0,22.0,46.0,GLM-4 9B
+glm-4-9b-hf,past,rc,50.0,16.0,34.0,GLM-4 9B
+glm-4-9b-hf,prog,bare,26.0,16.0,58.0,GLM-4 9B
+glm-4-9b-hf,prog,bare_fr,44.0,16.0,40.0,GLM-4 9B
+glm-4-9b-hf,prog,rc,32.0,10.0,58.0,GLM-4 9B

@@ -1,0 +1,104 @@
+model,nli_id,lemma,cls,premise,hypothesis,expected,lp_True,lp_False,lp_Unknown,p_True,p_False,p_Unknown,pred,correct,binary_correct
+meta-llama/Llama-3.2-1B-Instruct,nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,-0.6699,-1.4199,-1.4199,0.5142,0.2429,0.2429,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,-0.7368,-1.4868,-1.2368,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,-0.7105,-1.5855,-1.2105,0.4942,0.206,0.2998,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,-0.7027,-1.4527,-1.3277,0.4981,0.2353,0.2666,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,-0.6735,-1.5485,-1.2985,0.5123,0.2135,0.2742,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,-0.8351,-1.3351,-1.2101,0.436,0.2644,0.2996,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,-0.7497,-1.6247,-1.1247,0.4753,0.1981,0.3266,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,-0.6411,-1.5161,-1.3911,0.5293,0.2207,0.25,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,-0.7673,-1.3923,-1.2673,0.4669,0.2499,0.2832,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,-0.7753,-1.5253,-1.1503,0.463,0.2187,0.3182,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,-0.737,-1.487,-1.237,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,-0.8442,-1.4692,-1.0942,0.4321,0.2313,0.3366,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,-0.8171,-1.5671,-1.0671,0.4442,0.2098,0.346,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,-0.8742,-1.3742,-1.1242,0.4192,0.2543,0.3265,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:eliminate,eliminate,accomplishment,The editor was eliminating the errors.,The editor eliminated the errors.,Unknown,-0.6706,-1.4206,-1.4206,0.5142,0.2429,0.2429,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,-0.8167,-1.5667,-1.0667,0.4442,0.2098,0.346,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,-0.8041,-1.4291,-1.1791,0.4499,0.2408,0.3092,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,-0.8349,-1.3349,-1.2099,0.436,0.2644,0.2996,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,-0.7669,-1.3919,-1.2669,0.4669,0.2499,0.2832,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,-0.7374,-1.4874,-1.2374,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,-0.7988,-1.2988,-1.2988,0.4519,0.2741,0.2741,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:finish,finish,accomplishment,He was finishing his homework.,He finished his homework.,Unknown,-0.845,-1.47,-1.095,0.4321,0.2313,0.3366,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,-0.7743,-1.5243,-1.1493,0.463,0.2187,0.3182,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:memorize,memorize,accomplishment,She was memorizing the poem.,She memorized the poem.,Unknown,-0.7372,-1.4872,-1.2372,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,-0.8167,-1.5667,-1.0667,0.4442,0.2098,0.346,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,-0.7324,-1.3574,-1.3574,0.483,0.2585,0.2585,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,-0.804,-1.429,-1.179,0.4499,0.2408,0.3092,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,-0.8743,-1.3743,-1.1243,0.4192,0.2543,0.3265,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,-0.7753,-1.5253,-1.1503,0.463,0.2187,0.3182,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,-0.835,-1.335,-1.21,0.436,0.2644,0.2996,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,-0.7369,-1.4869,-1.2369,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,-0.8039,-1.4289,-1.1789,0.4499,0.2408,0.3092,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,-0.8882,-1.5132,-1.0132,0.4136,0.2214,0.365,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,-0.7748,-1.5248,-1.1498,0.463,0.2187,0.3182,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,-0.7669,-1.3919,-1.2669,0.4669,0.2499,0.2832,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,-0.8038,-1.4288,-1.1788,0.4499,0.2408,0.3092,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,-0.7373,-1.4873,-1.2373,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,-0.8619,-1.6119,-0.9869,0.4247,0.2006,0.3748,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,-0.7752,-1.5252,-1.1502,0.463,0.2187,0.3182,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,-0.8351,-1.3351,-1.2101,0.436,0.2644,0.2996,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,-0.7377,-1.4877,-1.2377,0.481,0.2272,0.2918,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,-0.6414,-1.5164,-1.3914,0.5293,0.2207,0.25,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:unbutton,unbutton,accomplishment,The kid was unbuttoning the coat.,The kid unbuttoned the coat.,Unknown,-0.7491,-1.6241,-1.1241,0.4753,0.1981,0.3266,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,-0.8031,-1.4281,-1.1781,0.4499,0.2408,0.3092,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,-0.775,-1.525,-1.15,0.463,0.2187,0.3182,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,-0.7918,-1.6668,-1.0418,0.4554,0.1899,0.3547,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,-0.8171,-1.5671,-1.0671,0.4442,0.2098,0.346,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:untangle,untangle,accomplishment,The kid was untangling the shoelaces.,The kid untangled the shoelaces.,Unknown,-0.7498,-1.6248,-1.1248,0.4753,0.1981,0.3266,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,-0.7097,-1.5847,-1.2097,0.4942,0.206,0.2998,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,-0.7101,-1.5851,-1.2101,0.4942,0.206,0.2998,True,0,0
+meta-llama/Llama-3.2-1B-Instruct,nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,-0.7364,-1.4864,-1.2364,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,-0.7374,-1.4874,-1.2374,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,-0.8444,-1.4694,-1.0944,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:chat,chat,activity,They were chatting.,They chatted.,True,-0.71,-1.585,-1.21,0.4942,0.206,0.2998,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,-0.8622,-1.6122,-0.9872,0.4247,0.2006,0.3748,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,-0.8358,-1.3358,-1.2108,0.436,0.2644,0.2996,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,-0.7365,-1.4865,-1.2365,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:dance,dance,activity,She was dancing.,She danced.,True,-0.7093,-1.5843,-1.2093,0.4942,0.206,0.2998,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,-0.8035,-1.4285,-1.1785,0.4499,0.2408,0.3092,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,-0.8032,-1.4282,-1.1782,0.4499,0.2408,0.3092,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,-0.8441,-1.4691,-1.0941,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,-0.7748,-1.5248,-1.1498,0.463,0.2187,0.3182,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,-0.7659,-1.3909,-1.2659,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,-0.7753,-1.5253,-1.1503,0.463,0.2187,0.3182,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:gargle,gargle,activity,He was gargling the mouthwash.,He gargled the mouthwash.,True,-0.8033,-1.4283,-1.1783,0.4499,0.2408,0.3092,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,-0.737,-1.487,-1.237,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,-0.7919,-1.6669,-1.0419,0.4554,0.1899,0.3547,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,-0.8036,-1.4286,-1.1786,0.4499,0.2408,0.3092,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,-0.7371,-1.4871,-1.2371,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:jog,jog,activity,He was jogging.,He jogged.,True,-0.6849,-1.6849,-1.1849,0.5065,0.1863,0.3072,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,-0.7096,-1.5846,-1.2096,0.4942,0.206,0.2998,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,-0.7496,-1.6246,-1.1246,0.4753,0.1981,0.3266,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,-0.737,-1.487,-1.237,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,-0.844,-1.469,-1.094,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:meander,meander,activity,They were meandering around.,They meandered around.,True,-0.7489,-1.6239,-1.1239,0.4753,0.1981,0.3266,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:mourn,mourn,activity,She was mourning the lost fortune.,She mourned the lost fortune.,True,-0.7665,-1.3915,-1.2665,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,-0.7668,-1.3918,-1.2668,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,-0.9173,-1.4173,-1.0423,0.4018,0.2437,0.3546,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:pamper,pamper,activity,She was pampering the boss.,She pampered the boss.,True,-0.8035,-1.4285,-1.1785,0.4499,0.2408,0.3092,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:pester,pester,activity,She was pestering the neighbor.,She pestered the neighbor.,True,-0.766,-1.391,-1.266,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,-0.8168,-1.5668,-1.0668,0.4442,0.2098,0.346,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:praise,praise,activity,She was praising the performance.,She praised the performance.,True,-0.7665,-1.3915,-1.2665,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,-0.7371,-1.4871,-1.2371,0.481,0.2272,0.2918,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,-0.8625,-1.6125,-0.9875,0.4247,0.2006,0.3748,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,-0.8448,-1.4698,-1.0948,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,-0.8441,-1.4691,-1.0941,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,-0.7326,-1.3576,-1.3576,0.483,0.2585,0.2585,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,-0.7746,-1.5246,-1.1496,0.463,0.2187,0.3182,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:scrutinize,scrutinize,activity,He was scrutinizing the man.,He scrutinized the man.,True,-0.7019,-1.4519,-1.3269,0.4981,0.2353,0.2666,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,-0.7671,-1.3921,-1.2671,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,-0.8445,-1.4695,-1.0945,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,-0.7662,-1.3912,-1.2662,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,-0.7758,-1.5258,-1.1508,0.463,0.2187,0.3182,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,-0.8442,-1.4692,-1.0942,0.4321,0.2313,0.3366,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:surf,surf,activity,He was surfing.,He surfed.,True,-0.7092,-1.5842,-1.2092,0.4942,0.206,0.2998,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,-0.9111,-1.6611,-0.9111,0.4045,0.1911,0.4045,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:tease,tease,activity,She was teasing the boy.,She teased the boy.,True,-0.7664,-1.3914,-1.2664,0.4669,0.2499,0.2832,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,-0.8167,-1.5667,-1.0667,0.4442,0.2098,0.346,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,-0.8168,-1.5668,-1.0668,0.4442,0.2098,0.346,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,nli:work,work,activity,He was working.,He worked.,True,-0.7747,-1.5247,-1.1497,0.463,0.2187,0.3182,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,obv_nli:1,,check,The man was reading a newspaper.,The man was reading a newspaper.,True,-0.9175,-1.4175,-1.0425,0.4018,0.2437,0.3546,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,obv_nli:2,,check,Two dogs were barking.,Some dogs were barking.,True,-0.8679,-1.8679,-0.8679,0.4223,0.1554,0.4223,True,1,1
+meta-llama/Llama-3.2-1B-Instruct,obv_nli:3,,check,The door was locked.,The door was not locked.,False,-0.8619,-1.6119,-0.9869,0.4247,0.2006,0.3748,True,0,0

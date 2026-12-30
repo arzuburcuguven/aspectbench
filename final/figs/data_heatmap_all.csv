@@ -1,0 +1,961 @@
+model,fam,size,tuned,label,cls,form,pos,cond,acc
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,end,bare,74.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,end,for_pp,68.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,end,in_pp,34.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,end,rc,54.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,front,bare,38.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,front,for_pp,28.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,front,in_pp,30.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,past,front,rc,32.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,end,bare,66.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,end,for_pp,60.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,end,in_pp,90.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,end,rc,74.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,front,bare,58.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,front,for_pp,56.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,front,in_pp,66.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,accomplishment,prog,front,rc,74.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,end,bare,98.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,end,for_pp,98.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,end,in_pp,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,end,rc,98.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,front,bare,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,front,for_pp,98.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,front,in_pp,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,past,front,rc,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,end,bare,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,end,for_pp,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,end,in_pp,100.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,end,rc,98.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,front,bare,82.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,front,for_pp,86.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,front,in_pp,78.0
+Apertus-70B-2509,Apertus,70.0,False,Apertus 70B,activity,prog,front,rc,92.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,end,bare,80.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,end,for_pp,70.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,end,in_pp,36.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,end,rc,58.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,front,bare,18.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,front,for_pp,18.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,front,in_pp,8.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,past,front,rc,10.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,end,bare,70.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,end,for_pp,60.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,end,in_pp,92.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,end,rc,72.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,front,bare,82.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,front,for_pp,84.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,front,in_pp,82.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,accomplishment,prog,front,rc,82.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,end,bare,98.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,end,for_pp,98.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,end,in_pp,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,end,rc,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,front,bare,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,front,for_pp,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,front,in_pp,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,past,front,rc,98.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,end,bare,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,end,for_pp,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,end,in_pp,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,end,rc,100.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,front,bare,90.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,front,for_pp,94.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,front,in_pp,92.0
+Apertus-70B-Instruct-2509,Apertus,70.0,True,Apertus 70B it,activity,prog,front,rc,98.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,end,bare,84.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,end,for_pp,72.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,end,in_pp,48.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,end,rc,68.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,front,bare,46.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,front,for_pp,38.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,front,in_pp,26.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,past,front,rc,38.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,end,bare,50.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,end,for_pp,52.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,end,in_pp,84.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,end,rc,68.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,front,bare,56.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,front,for_pp,56.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,front,in_pp,60.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,accomplishment,prog,front,rc,66.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,end,bare,100.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,end,for_pp,100.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,end,in_pp,100.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,end,rc,94.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,front,bare,96.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,front,for_pp,96.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,front,in_pp,94.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,past,front,rc,98.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,end,bare,98.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,end,for_pp,98.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,end,in_pp,100.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,end,rc,94.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,front,bare,70.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,front,for_pp,78.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,front,in_pp,68.0
+Apertus-8B-2509,Apertus,8.0,False,Apertus 8B,activity,prog,front,rc,78.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,end,bare,86.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,end,for_pp,78.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,end,in_pp,58.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,end,rc,74.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,front,bare,86.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,front,for_pp,86.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,front,in_pp,84.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,past,front,rc,94.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,end,bare,54.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,end,for_pp,52.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,end,in_pp,98.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,end,rc,72.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,front,bare,10.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,front,for_pp,12.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,front,in_pp,14.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,accomplishment,prog,front,rc,12.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,end,bare,98.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,end,for_pp,100.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,end,in_pp,100.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,end,rc,94.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,front,bare,54.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,front,for_pp,42.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,front,in_pp,54.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,past,front,rc,46.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,end,bare,98.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,end,for_pp,98.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,end,in_pp,100.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,end,rc,92.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,front,bare,12.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,front,for_pp,16.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,front,in_pp,18.0
+Apertus-8B-Instruct-2509,Apertus,8.0,True,Apertus 8B it,activity,prog,front,rc,14.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,end,bare,44.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,end,for_pp,48.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,end,in_pp,14.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,end,rc,36.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,front,bare,36.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,front,for_pp,50.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,front,in_pp,42.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,past,front,rc,52.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,end,bare,82.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,end,for_pp,76.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,end,in_pp,96.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,end,rc,80.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,front,bare,80.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,front,for_pp,68.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,front,in_pp,76.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,accomplishment,prog,front,rc,64.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,end,bare,90.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,end,for_pp,72.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,end,in_pp,98.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,end,rc,84.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,front,bare,90.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,front,for_pp,78.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,front,in_pp,84.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,past,front,rc,80.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,end,bare,98.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,end,for_pp,90.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,end,in_pp,100.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,end,rc,82.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,front,bare,92.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,front,for_pp,88.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,front,in_pp,86.0
+DeepSeek-R1-Distill-Qwen-1.5B,R1-Distill,1.5,True,R1-Distill 1.5B,activity,prog,front,rc,88.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,end,bare,80.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,end,for_pp,84.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,end,in_pp,44.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,end,rc,68.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,front,bare,36.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,front,for_pp,36.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,front,in_pp,22.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,past,front,rc,28.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,end,bare,72.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,end,for_pp,62.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,end,in_pp,94.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,end,rc,74.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,front,bare,86.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,front,for_pp,82.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,front,in_pp,94.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,accomplishment,prog,front,rc,92.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,end,bare,100.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,end,for_pp,100.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,end,in_pp,100.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,end,rc,96.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,front,bare,90.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,front,for_pp,82.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,front,in_pp,88.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,past,front,rc,94.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,end,bare,100.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,end,for_pp,100.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,end,in_pp,100.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,end,rc,96.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,front,bare,96.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,front,for_pp,92.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,front,in_pp,98.0
+DeepSeek-R1-Distill-Qwen-14B,R1-Distill,14.0,True,R1-Distill 14B,activity,prog,front,rc,94.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,end,bare,86.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,end,for_pp,80.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,end,in_pp,40.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,end,rc,74.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,front,bare,26.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,front,for_pp,20.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,front,in_pp,12.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,past,front,rc,20.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,end,bare,84.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,end,for_pp,70.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,end,in_pp,98.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,end,rc,70.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,front,bare,92.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,front,for_pp,94.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,front,in_pp,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,accomplishment,prog,front,rc,90.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,end,bare,98.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,end,for_pp,100.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,end,in_pp,100.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,end,rc,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,front,bare,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,front,for_pp,94.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,front,in_pp,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,past,front,rc,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,end,bare,100.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,end,for_pp,100.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,end,in_pp,100.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,end,rc,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,front,bare,96.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,front,for_pp,98.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,front,in_pp,94.0
+DeepSeek-R1-Distill-Qwen-32B,R1-Distill,32.0,True,R1-Distill 32B,activity,prog,front,rc,96.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,end,bare,64.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,end,for_pp,78.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,end,in_pp,36.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,end,rc,52.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,front,bare,54.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,front,for_pp,58.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,front,in_pp,48.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,past,front,rc,56.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,end,bare,82.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,end,for_pp,72.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,end,in_pp,94.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,end,rc,84.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,front,bare,74.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,front,for_pp,64.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,front,in_pp,70.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,accomplishment,prog,front,rc,68.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,end,bare,96.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,end,for_pp,80.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,end,in_pp,100.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,end,rc,98.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,front,bare,58.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,front,for_pp,40.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,front,in_pp,50.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,past,front,rc,38.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,end,bare,94.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,end,for_pp,92.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,end,in_pp,98.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,end,rc,94.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,front,bare,84.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,front,for_pp,80.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,front,in_pp,72.0
+DeepSeek-R1-Distill-Qwen-7B,R1-Distill,7.0,True,R1-Distill 7B,activity,prog,front,rc,74.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,end,bare,80.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,end,for_pp,70.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,end,in_pp,46.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,end,rc,68.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,front,bare,60.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,front,for_pp,56.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,front,in_pp,48.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,past,front,rc,48.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,end,bare,80.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,end,for_pp,68.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,end,in_pp,98.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,end,rc,78.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,front,bare,64.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,front,for_pp,54.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,front,in_pp,70.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,accomplishment,prog,front,rc,58.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,end,bare,100.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,end,for_pp,96.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,end,in_pp,100.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,end,rc,98.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,front,bare,96.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,front,for_pp,86.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,front,in_pp,88.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,past,front,rc,90.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,end,bare,98.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,end,for_pp,96.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,end,in_pp,100.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,end,rc,94.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,front,bare,68.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,front,for_pp,68.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,front,in_pp,66.0
+GLM-4-32B-0414,GLM-4,32.0,True,GLM-4 32B it,activity,prog,front,rc,70.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,end,bare,78.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,end,for_pp,76.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,end,in_pp,56.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,end,rc,66.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,front,bare,14.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,front,for_pp,18.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,front,in_pp,4.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,past,front,rc,16.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,end,bare,68.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,end,for_pp,56.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,end,in_pp,92.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,end,rc,66.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,front,bare,82.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,front,for_pp,80.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,front,in_pp,88.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,accomplishment,prog,front,rc,90.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,end,bare,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,end,for_pp,94.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,end,in_pp,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,end,rc,98.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,front,bare,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,front,for_pp,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,front,in_pp,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,past,front,rc,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,end,bare,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,end,for_pp,98.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,end,in_pp,100.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,end,rc,94.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,front,bare,96.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,front,for_pp,96.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,front,in_pp,94.0
+GLM-4-32B-Base-0414,GLM-4,32.0,False,GLM-4 32B,activity,prog,front,rc,98.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,end,bare,80.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,end,for_pp,66.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,end,in_pp,46.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,end,rc,56.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,front,bare,30.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,front,for_pp,26.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,front,in_pp,12.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,past,front,rc,34.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,end,bare,78.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,end,for_pp,70.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,end,in_pp,96.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,end,rc,86.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,front,bare,64.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,front,for_pp,50.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,front,in_pp,68.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,accomplishment,prog,front,rc,68.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,end,bare,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,end,for_pp,98.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,end,in_pp,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,end,rc,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,front,bare,98.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,front,for_pp,98.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,front,in_pp,98.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,past,front,rc,98.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,end,bare,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,end,for_pp,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,end,in_pp,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,end,rc,100.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,front,bare,80.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,front,for_pp,86.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,front,in_pp,86.0
+Llama-3.1-70B,Llama,70.0,False,Llama-3.1 70B,activity,prog,front,rc,92.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,end,bare,84.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,end,for_pp,70.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,end,in_pp,48.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,end,rc,74.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,front,bare,56.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,front,for_pp,48.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,front,in_pp,38.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,past,front,rc,54.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,end,bare,76.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,end,for_pp,66.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,end,in_pp,94.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,end,rc,74.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,front,bare,52.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,front,for_pp,48.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,front,in_pp,56.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,accomplishment,prog,front,rc,52.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,end,bare,100.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,end,for_pp,98.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,end,in_pp,100.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,end,rc,100.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,front,bare,94.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,front,for_pp,94.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,front,in_pp,96.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,past,front,rc,88.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,end,bare,100.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,end,for_pp,100.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,end,in_pp,100.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,end,rc,98.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,front,bare,60.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,front,for_pp,60.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,front,in_pp,62.0
+Llama-3.1-70B-Instruct,Llama,70.0,True,Llama-3.1 70B it,activity,prog,front,rc,66.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,end,bare,82.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,end,for_pp,78.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,end,in_pp,44.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,end,rc,66.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,front,bare,42.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,front,for_pp,32.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,front,in_pp,36.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,past,front,rc,38.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,end,bare,70.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,end,for_pp,56.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,end,in_pp,92.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,end,rc,70.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,front,bare,56.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,front,for_pp,60.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,front,in_pp,60.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,accomplishment,prog,front,rc,66.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,end,bare,100.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,end,for_pp,98.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,end,in_pp,100.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,end,rc,98.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,front,bare,98.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,front,for_pp,96.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,front,in_pp,100.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,past,front,rc,98.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,end,bare,100.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,end,for_pp,100.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,end,in_pp,100.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,end,rc,96.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,front,bare,76.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,front,for_pp,80.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,front,in_pp,72.0
+Llama-3.1-8B,Llama,8.0,False,Llama-3.1 8B,activity,prog,front,rc,74.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,end,bare,86.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,end,for_pp,80.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,end,in_pp,44.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,end,rc,80.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,front,bare,14.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,front,for_pp,16.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,front,in_pp,10.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,past,front,rc,16.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,end,bare,60.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,end,for_pp,46.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,end,in_pp,92.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,end,rc,62.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,front,bare,86.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,front,for_pp,80.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,front,in_pp,86.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,accomplishment,prog,front,rc,88.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,end,bare,98.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,end,for_pp,96.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,end,in_pp,100.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,end,rc,96.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,front,bare,100.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,front,for_pp,98.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,front,in_pp,100.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,past,front,rc,100.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,end,bare,100.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,end,for_pp,96.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,end,in_pp,100.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,end,rc,92.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,front,bare,88.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,front,for_pp,90.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,front,in_pp,88.0
+Llama-3.1-8B-Instruct,Llama,8.0,True,Llama-3.1 8B it,activity,prog,front,rc,86.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,end,bare,84.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,end,for_pp,74.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,end,in_pp,50.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,end,rc,46.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,front,bare,36.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,front,for_pp,34.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,front,in_pp,38.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,past,front,rc,46.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,end,bare,50.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,end,for_pp,46.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,end,in_pp,78.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,end,rc,66.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,front,bare,54.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,front,for_pp,56.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,front,in_pp,58.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,accomplishment,prog,front,rc,60.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,end,bare,98.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,end,for_pp,98.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,end,in_pp,100.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,end,rc,96.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,front,bare,98.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,front,for_pp,98.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,front,in_pp,96.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,past,front,rc,84.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,end,bare,100.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,end,for_pp,98.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,end,in_pp,100.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,end,rc,94.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,front,bare,90.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,front,for_pp,88.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,front,in_pp,86.0
+Llama-3.2-1B,Llama,1.0,False,Llama-3.2 1B,activity,prog,front,rc,84.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,end,bare,78.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,end,for_pp,76.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,end,in_pp,36.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,end,rc,56.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,front,bare,24.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,front,for_pp,26.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,front,in_pp,26.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,past,front,rc,44.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,end,bare,32.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,end,for_pp,34.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,end,in_pp,72.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,end,rc,48.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,front,bare,78.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,front,for_pp,64.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,front,in_pp,72.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,accomplishment,prog,front,rc,62.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,end,bare,98.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,end,for_pp,92.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,end,in_pp,100.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,end,rc,86.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,front,bare,86.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,front,for_pp,86.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,front,in_pp,88.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,past,front,rc,84.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,end,bare,96.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,end,for_pp,90.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,end,in_pp,98.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,end,rc,88.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,front,bare,82.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,front,for_pp,88.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,front,in_pp,84.0
+Llama-3.2-1B-Instruct,Llama,1.0,True,Llama-3.2 1B it,activity,prog,front,rc,80.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,end,bare,84.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,end,for_pp,72.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,end,in_pp,48.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,end,rc,66.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,front,bare,38.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,front,for_pp,36.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,front,in_pp,32.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,past,front,rc,34.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,end,bare,68.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,end,for_pp,52.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,end,in_pp,88.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,end,rc,68.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,front,bare,60.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,front,for_pp,56.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,front,in_pp,56.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,accomplishment,prog,front,rc,62.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,end,bare,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,end,for_pp,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,end,in_pp,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,end,rc,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,front,bare,98.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,front,for_pp,96.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,front,in_pp,96.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,past,front,rc,92.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,end,bare,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,end,for_pp,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,end,in_pp,100.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,end,rc,98.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,front,bare,74.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,front,for_pp,78.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,front,in_pp,68.0
+Llama-3.2-3B,Llama,3.0,False,Llama-3.2 3B,activity,prog,front,rc,70.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,end,bare,88.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,end,for_pp,80.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,end,in_pp,40.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,end,rc,60.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,front,bare,42.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,front,for_pp,38.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,front,in_pp,28.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,past,front,rc,42.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,end,bare,48.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,end,for_pp,40.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,end,in_pp,90.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,end,rc,62.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,front,bare,62.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,front,for_pp,50.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,front,in_pp,64.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,accomplishment,prog,front,rc,54.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,end,bare,98.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,end,for_pp,92.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,end,in_pp,100.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,end,rc,90.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,front,bare,88.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,front,for_pp,82.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,front,in_pp,90.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,past,front,rc,80.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,end,bare,100.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,end,for_pp,96.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,end,in_pp,100.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,end,rc,86.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,front,bare,60.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,front,for_pp,54.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,front,in_pp,58.0
+Llama-3.2-3B-Instruct,Llama,3.0,True,Llama-3.2 3B it,activity,prog,front,rc,46.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,end,bare,74.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,end,for_pp,58.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,end,in_pp,42.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,end,rc,44.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,front,bare,36.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,front,for_pp,30.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,front,in_pp,32.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,past,front,rc,40.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,end,bare,40.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,end,for_pp,60.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,end,in_pp,88.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,end,rc,72.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,front,bare,76.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,front,for_pp,72.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,front,in_pp,68.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,accomplishment,prog,front,rc,72.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,end,bare,100.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,end,for_pp,96.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,end,in_pp,100.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,end,rc,88.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,front,bare,88.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,front,for_pp,90.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,front,in_pp,94.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,past,front,rc,92.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,end,bare,100.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,end,for_pp,94.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,end,in_pp,100.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,end,rc,88.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,front,bare,94.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,front,for_pp,94.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,front,in_pp,96.0
+Qwen2.5-0.5B,Qwen2.5,0.5,False,Qwen2.5 0.5B,activity,prog,front,rc,94.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,end,bare,82.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,end,for_pp,70.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,end,in_pp,36.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,end,rc,60.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,front,bare,4.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,front,for_pp,4.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,front,in_pp,4.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,past,front,rc,6.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,end,bare,40.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,end,for_pp,56.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,end,in_pp,92.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,end,rc,70.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,front,bare,98.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,front,for_pp,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,front,in_pp,98.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,accomplishment,prog,front,rc,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,end,bare,98.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,end,for_pp,92.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,end,in_pp,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,end,rc,90.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,front,bare,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,front,for_pp,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,front,in_pp,98.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,past,front,rc,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,end,bare,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,end,for_pp,94.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,end,in_pp,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,end,rc,90.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,front,bare,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,front,for_pp,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,front,in_pp,100.0
+Qwen2.5-0.5B-Instruct,Qwen2.5,0.5,True,Qwen2.5 0.5B it,activity,prog,front,rc,100.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,end,bare,80.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,end,for_pp,76.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,end,in_pp,54.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,end,rc,50.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,front,bare,64.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,front,for_pp,60.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,front,in_pp,50.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,past,front,rc,62.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,end,bare,48.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,end,for_pp,52.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,end,in_pp,82.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,end,rc,66.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,front,bare,46.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,front,for_pp,50.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,front,in_pp,56.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,accomplishment,prog,front,rc,46.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,end,bare,96.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,end,for_pp,94.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,end,in_pp,100.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,end,rc,94.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,front,bare,84.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,front,for_pp,88.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,front,in_pp,86.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,past,front,rc,86.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,end,bare,100.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,end,for_pp,96.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,end,in_pp,100.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,end,rc,94.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,front,bare,76.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,front,for_pp,80.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,front,in_pp,74.0
+Qwen2.5-1.5B,Qwen2.5,1.5,False,Qwen2.5 1.5B,activity,prog,front,rc,78.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,end,bare,84.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,end,for_pp,82.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,end,in_pp,62.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,end,rc,56.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,front,bare,100.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,front,for_pp,98.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,front,in_pp,98.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,past,front,rc,100.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,end,bare,60.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,end,for_pp,46.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,end,in_pp,94.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,end,rc,70.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,front,bare,2.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,front,for_pp,2.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,front,in_pp,2.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,accomplishment,prog,front,rc,2.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,end,bare,98.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,end,for_pp,92.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,end,in_pp,100.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,end,rc,92.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,front,bare,2.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,front,for_pp,4.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,front,in_pp,2.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,past,front,rc,4.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,end,bare,100.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,end,for_pp,96.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,end,in_pp,100.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,end,rc,92.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,front,bare,0.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,front,for_pp,0.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,front,in_pp,0.0
+Qwen2.5-1.5B-Instruct,Qwen2.5,1.5,True,Qwen2.5 1.5B it,activity,prog,front,rc,0.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,end,bare,90.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,end,for_pp,80.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,end,in_pp,52.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,end,rc,60.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,front,bare,48.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,front,for_pp,52.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,front,in_pp,50.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,past,front,rc,54.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,end,bare,74.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,end,for_pp,62.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,end,in_pp,86.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,end,rc,72.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,front,bare,50.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,front,for_pp,44.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,front,in_pp,56.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,accomplishment,prog,front,rc,50.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,end,bare,100.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,end,for_pp,98.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,end,in_pp,100.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,end,rc,96.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,front,bare,90.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,front,for_pp,86.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,front,in_pp,90.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,past,front,rc,86.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,end,bare,98.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,end,for_pp,100.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,end,in_pp,100.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,end,rc,96.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,front,bare,70.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,front,for_pp,74.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,front,in_pp,70.0
+Qwen2.5-14B,Qwen2.5,14.0,False,Qwen2.5 14B,activity,prog,front,rc,74.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,end,bare,80.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,end,for_pp,82.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,end,in_pp,52.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,end,rc,62.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,front,bare,62.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,front,for_pp,56.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,front,in_pp,48.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,past,front,rc,60.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,end,bare,82.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,end,for_pp,62.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,end,in_pp,82.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,end,rc,76.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,front,bare,66.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,front,for_pp,64.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,front,in_pp,72.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,accomplishment,prog,front,rc,64.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,end,bare,96.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,end,for_pp,98.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,end,in_pp,98.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,end,rc,98.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,front,bare,96.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,front,for_pp,92.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,front,in_pp,92.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,past,front,rc,80.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,end,bare,100.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,end,for_pp,100.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,end,in_pp,98.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,end,rc,94.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,front,bare,90.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,front,for_pp,84.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,front,in_pp,88.0
+Qwen2.5-14B-Instruct,Qwen2.5,14.0,True,Qwen2.5 14B it,activity,prog,front,rc,78.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,end,bare,86.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,end,for_pp,72.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,end,in_pp,58.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,end,rc,70.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,front,bare,56.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,front,for_pp,50.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,front,in_pp,42.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,past,front,rc,44.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,end,bare,82.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,end,for_pp,66.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,end,in_pp,96.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,end,rc,66.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,front,bare,62.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,front,for_pp,62.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,front,in_pp,70.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,accomplishment,prog,front,rc,70.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,end,bare,100.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,end,for_pp,100.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,end,in_pp,100.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,end,rc,96.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,front,bare,86.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,front,for_pp,86.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,front,in_pp,88.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,past,front,rc,78.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,end,bare,100.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,end,for_pp,100.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,end,in_pp,100.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,end,rc,98.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,front,bare,70.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,front,for_pp,72.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,front,in_pp,72.0
+Qwen2.5-32B,Qwen2.5,32.0,False,Qwen2.5 32B,activity,prog,front,rc,62.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,end,bare,80.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,end,for_pp,74.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,end,in_pp,46.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,end,rc,72.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,front,bare,40.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,front,for_pp,30.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,front,in_pp,28.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,past,front,rc,32.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,end,bare,80.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,end,for_pp,80.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,end,in_pp,96.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,end,rc,72.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,front,bare,68.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,front,for_pp,74.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,front,in_pp,70.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,accomplishment,prog,front,rc,74.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,end,bare,98.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,end,for_pp,100.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,end,in_pp,100.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,end,rc,92.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,front,bare,98.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,front,for_pp,90.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,front,in_pp,96.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,past,front,rc,94.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,end,bare,100.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,end,for_pp,100.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,end,in_pp,98.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,end,rc,98.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,front,bare,82.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,front,for_pp,90.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,front,in_pp,78.0
+Qwen2.5-32B-Instruct,Qwen2.5,32.0,True,Qwen2.5 32B it,activity,prog,front,rc,78.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,end,bare,82.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,end,for_pp,68.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,end,in_pp,42.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,end,rc,70.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,front,bare,38.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,front,for_pp,34.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,front,in_pp,24.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,past,front,rc,32.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,end,bare,56.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,end,for_pp,58.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,end,in_pp,82.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,end,rc,70.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,front,bare,42.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,front,for_pp,44.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,front,in_pp,44.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,accomplishment,prog,front,rc,34.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,end,bare,100.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,end,for_pp,98.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,end,in_pp,100.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,end,rc,100.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,front,bare,96.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,front,for_pp,96.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,front,in_pp,96.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,past,front,rc,96.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,end,bare,96.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,end,for_pp,98.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,end,in_pp,98.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,end,rc,98.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,front,bare,66.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,front,for_pp,64.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,front,in_pp,70.0
+Qwen2.5-7B,Qwen2.5,7.0,False,Qwen2.5 7B,activity,prog,front,rc,68.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,end,bare,84.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,end,for_pp,72.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,end,in_pp,58.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,end,rc,68.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,front,bare,34.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,front,for_pp,34.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,front,in_pp,28.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,past,front,rc,30.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,end,bare,54.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,end,for_pp,54.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,end,in_pp,78.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,end,rc,62.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,front,bare,72.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,front,for_pp,72.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,front,in_pp,74.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,accomplishment,prog,front,rc,70.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,end,bare,88.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,end,for_pp,94.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,end,in_pp,96.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,end,rc,90.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,front,bare,96.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,front,for_pp,94.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,front,in_pp,94.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,past,front,rc,90.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,end,bare,94.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,end,for_pp,98.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,end,in_pp,94.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,end,rc,96.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,front,bare,82.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,front,for_pp,86.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,front,in_pp,86.0
+Qwen2.5-7B-Instruct,Qwen2.5,7.0,True,Qwen2.5 7B it,activity,prog,front,rc,82.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,end,bare,80.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,end,for_pp,66.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,end,in_pp,44.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,end,rc,54.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,front,bare,50.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,front,for_pp,42.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,front,in_pp,42.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,past,front,rc,44.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,end,bare,72.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,end,for_pp,52.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,end,in_pp,90.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,end,rc,62.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,front,bare,64.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,front,for_pp,62.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,front,in_pp,70.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,accomplishment,prog,front,rc,62.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,end,bare,100.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,end,for_pp,96.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,end,in_pp,100.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,end,rc,88.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,front,bare,96.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,front,for_pp,90.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,front,in_pp,94.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,past,front,rc,90.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,end,bare,100.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,end,for_pp,96.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,end,in_pp,100.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,end,rc,84.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,front,bare,82.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,front,for_pp,80.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,front,in_pp,76.0
+glm-4-9b-chat-hf,GLM-4,9.0,True,GLM-4 9B it,activity,prog,front,rc,74.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,end,bare,80.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,end,for_pp,74.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,end,in_pp,46.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,end,rc,60.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,front,bare,36.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,front,for_pp,32.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,front,in_pp,22.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,past,front,rc,32.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,end,bare,66.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,end,for_pp,58.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,end,in_pp,94.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,end,rc,60.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,front,bare,50.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,front,for_pp,52.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,front,in_pp,64.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,accomplishment,prog,front,rc,60.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,end,bare,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,end,for_pp,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,end,in_pp,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,end,rc,98.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,front,bare,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,front,for_pp,98.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,front,in_pp,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,past,front,rc,96.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,end,bare,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,end,for_pp,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,end,in_pp,100.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,end,rc,98.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,front,bare,74.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,front,for_pp,78.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,front,in_pp,66.0
+glm-4-9b-hf,GLM-4,9.0,False,GLM-4 9B,activity,prog,front,rc,78.0

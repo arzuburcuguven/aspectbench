@@ -1,0 +1,207 @@
+model,prompt,nli_id,lemma,cls,premise,hypothesis,expected,pred,correct,reply
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:eliminate,eliminate,accomplishment,The editor was eliminating the errors.,The editor eliminated the errors.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:finish,finish,accomplishment,He was finishing his homework.,He finished his homework.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:memorize,memorize,accomplishment,She was memorizing the poem.,She memorized the poem.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:unbutton,unbutton,accomplishment,The kid was unbuttoning the coat.,The kid unbuttoned the coat.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:untangle,untangle,accomplishment,The kid was untangling the shoelaces.,The kid untangled the shoelaces.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:chat,chat,activity,They were chatting.,They chatted.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:dance,dance,activity,She was dancing.,She danced.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:gargle,gargle,activity,He was gargling the mouthwash.,He gargled the mouthwash.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:jog,jog,activity,He was jogging.,He jogged.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:meander,meander,activity,They were meandering around.,They meandered around.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:mourn,mourn,activity,She was mourning the lost fortune.,She mourned the lost fortune.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:pamper,pamper,activity,She was pampering the boss.,She pampered the boss.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:pester,pester,activity,She was pestering the neighbor.,She pestered the neighbor.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:praise,praise,activity,She was praising the performance.,She praised the performance.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:scrutinize,scrutinize,activity,He was scrutinizing the man.,He scrutinized the man.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:surf,surf,activity,He was surfing.,He surfed.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:tease,tease,activity,She was teasing the boy.,She teased the boy.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,nli:work,work,activity,He was working.,He worked.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,obv_nli:1,,check,The man was reading a newspaper.,The man was reading a newspaper.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,obv_nli:2,,check,Two dogs were barking.,Some dogs were barking.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ours,obv_nli:3,,check,The door was locked.,The door was not locked.,False,False,1,False.
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,Unknown,1,Unknown
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,Unknown,1,Unknown
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,Unknown,1,Unknown
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:eliminate,eliminate,accomplishment,The editor was eliminating the errors.,The editor eliminated the errors.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:finish,finish,accomplishment,He was finishing his homework.,He finished his homework.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:memorize,memorize,accomplishment,She was memorizing the poem.,She memorized the poem.,Unknown,Unknown,1,Unknown
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,Unknown,1,Unknown
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:unbutton,unbutton,accomplishment,The kid was unbuttoning the coat.,The kid unbuttoned the coat.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,Unknown,1,Unknown
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:untangle,untangle,accomplishment,The kid was untangling the shoelaces.,The kid untangled the shoelaces.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,True,0,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:chat,chat,activity,They were chatting.,They chatted.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:dance,dance,activity,She was dancing.,She danced.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:gargle,gargle,activity,He was gargling the mouthwash.,He gargled the mouthwash.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:jog,jog,activity,He was jogging.,He jogged.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:meander,meander,activity,They were meandering around.,They meandered around.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:mourn,mourn,activity,She was mourning the lost fortune.,She mourned the lost fortune.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:pamper,pamper,activity,She was pampering the boss.,She pampered the boss.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:pester,pester,activity,She was pestering the neighbor.,She pestered the neighbor.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:praise,praise,activity,She was praising the performance.,She praised the performance.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:scrutinize,scrutinize,activity,He was scrutinizing the man.,He scrutinized the man.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:surf,surf,activity,He was surfing.,He surfed.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:tease,tease,activity,She was teasing the boy.,She teased the boy.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,nli:work,work,activity,He was working.,He worked.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,obv_nli:1,,check,The man was reading a newspaper.,The man was reading a newspaper.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,obv_nli:2,,check,Two dogs were barking.,Some dogs were barking.,True,True,1,True
+meta-llama/Llama-3.1-8B-Instruct,ma,obv_nli:3,,check,The door was locked.,The door was not locked.,False,False,1,False

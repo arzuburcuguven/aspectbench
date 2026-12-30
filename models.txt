@@ -1,0 +1,5 @@
+Qwen/Qwen2.5-7B-Instruct
+meta-llama/Llama-3.1-8B-Instruct
+# add the two others here, one per line, e.g.
+# google/gemma-2-9b-it
+# allenai/OLMo-2-1124-7B-Instruct

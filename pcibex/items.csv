@@ -1,0 +1,331 @@
+Group,Type,ItemID,Verb,Tense,Cond,Pos,SentA,SentB,A_prep,Expected
+L1,trial,mp:amass:past:bare:end,amass,past,bare,end,The aristocratic family amassed quite a collection in ten years.,The aristocratic family amassed quite a collection for ten years.,in,in
+L1,trial,mp:behead:past:RC:end,behead,past,RC,end,The butcher beheaded the pig that came from Italy for twenty minutes.,The butcher beheaded the pig that came from Italy in twenty minutes.,for,in
+L1,trial,mp:build:past:bare:front,build,past,bare,front,"In five years, the illustrious emperor built the palace.","For five years, the illustrious emperor built the palace.",in,in
+L1,trial,mp:civilize:prog:bare:end,civilize,prog,bare,end,The boarding school was civilizing the feral boy for two years.,The boarding school was civilizing the feral boy in two years.,for,for
+L1,trial,mp:concoct:prog:RC:end,concoct,prog,RC,end,She was concocting a drink that tasted like grass in five minutes.,She was concocting a drink that tasted like grass for five minutes.,in,for
+L1,trial,mp:crate:prog:bare:front,crate,prog,bare,front,"In three days, the warehouse workers were crating the equipment.","For three days, the warehouse workers were crating the equipment.",in,for
+L1,trial,mp:crochet:past:bare:end,crochet,past,bare,end,The young man crocheted a doily for five days.,The young man crocheted a doily in five days.,for,in
+L1,trial,mp:decipher:past:RC:end,decipher,past,RC,end,The researchers deciphered the engraving that was an artifact from ancient civilizations for six months.,The researchers deciphered the engraving that was an artifact from ancient civilizations in six months.,for,in
+L1,trial,mp:decode:past:bare:front,decode,past,bare,front,"For two days, the computer decoded the cipher.","In two days, the computer decoded the cipher.",for,in
+L1,trial,mp:demolish:prog:bare:end,demolish,prog,bare,end,The municipality was demolishing the old vacant building in two weeks.,The municipality was demolishing the old vacant building for two weeks.,in,for
+L1,trial,mp:devise:prog:RC:end,devise,prog,RC,end,The team was devising the brand strategy that surprised the market for two months.,The team was devising the brand strategy that surprised the market in two months.,for,for
+L1,trial,mp:devour:prog:bare:front,devour,prog,bare,front,"For twenty minutes, he was devouring the chicken stew.","In twenty minutes, he was devouring the chicken stew.",for,for
+L1,trial,mp:diagnose:past:bare:end,diagnose,past,bare,end,The doctor diagnosed the patient for two hours.,The doctor diagnosed the patient in two hours.,for,in
+L1,trial,mp:dismantle:past:RC:end,dismantle,past,RC,end,She dismantled the monitor that her company bought for twenty minutes.,She dismantled the monitor that her company bought in twenty minutes.,for,in
+L1,trial,mp:eliminate:past:bare:front,eliminate,past,bare,front,"In two hours, the editor eliminated the errors.","For two hours, the editor eliminated the errors.",in,in
+L1,trial,mp:erect:prog:bare:end,erect,prog,bare,end,The firm was erecting the building in two years.,The firm was erecting the building for two years.,in,for
+L1,trial,mp:excavate:prog:RC:end,excavate,prog,RC,end,The archaeologists were excavating the mosaic that depicts Noah's Ark for two months.,The archaeologists were excavating the mosaic that depicts Noah's Ark in two months.,for,for
+L1,trial,mp:exterminate:prog:bare:front,exterminate,prog,bare,front,"In two hours, he was exterminating the wasp colony.","For two hours, he was exterminating the wasp colony.",in,for
+L1,trial,mp:extinguish:past:bare:end,extinguish,past,bare,end,The fireman extinguished the fire in two hours.,The fireman extinguished the fire for two hours.,in,in
+L1,trial,mp:extricate:past:RC:end,extricate,past,RC,end,The bear extricated itself from the trap that held its hind leg for ten minutes.,The bear extricated itself from the trap that held its hind leg in ten minutes.,for,in
+L1,trial,mp:fabricate:past:bare:front,fabricate,past,bare,front,"For ten minutes, she fabricated a story.","In ten minutes, she fabricated a story.",for,in
+L1,trial,mp:finish:prog:bare:end,finish,prog,bare,end,He was finishing his homework for two hours.,He was finishing his homework in two hours.,for,for
+L1,trial,mp:furnish:prog:RC:end,furnish,prog,RC,end,She was furnishing the mansion that was located to the south for two months.,She was furnishing the mansion that was located to the south in two months.,for,for
+L1,trial,mp:memorize:prog:bare:front,memorize,prog,bare,front,"In ten minutes, she was memorizing the poem.","For ten minutes, she was memorizing the poem.",in,for
+L1,trial,mp:mend:past:bare:end,mend,past,bare,end,The fractured bones mended for six weeks.,The fractured bones mended in six weeks.,for,in
+L1,trial,mp:obliterate:past:RC:end,obliterate,past,RC,end,The chair's son obliterated the records that contained the evidence for twenty minutes.,The chair's son obliterated the records that contained the evidence in twenty minutes.,for,in
+L1,trial,mp:patch:past:bare:front,patch,past,bare,front,"In two weeks, the mechanic patched the old car.","For two weeks, the mechanic patched the old car.",in,in
+L1,trial,mp:raze:prog:bare:end,raze,prog,bare,end,The fire was razing the ancient trees in two weeks.,The fire was razing the ancient trees for two weeks.,in,for
+L1,trial,mp:reap:prog:RC:end,reap,prog,RC,end,The workers were reaping the crops that sustain the local economy in two days.,The workers were reaping the crops that sustain the local economy for two days.,in,for
+L1,trial,mp:reassemble:prog:bare:front,reassemble,prog,bare,front,"For ten minutes, the duke was reassembling the pistol.","In ten minutes, the duke was reassembling the pistol.",for,for
+L1,trial,mp:recount:past:bare:end,recount,past,bare,end,He recounted the events for two hours.,He recounted the events in two hours.,for,in
+L1,trial,mp:remodel:past:RC:end,remodel,past,RC,end,The new owners remodeled the farmhouse that they inherited in two years.,The new owners remodeled the farmhouse that they inherited for two years.,in,in
+L1,trial,mp:repair:past:bare:front,repair,past,bare,front,"In twenty minutes, he repaired the flat tire.","For twenty minutes, he repaired the flat tire.",in,in
+L1,trial,mp:rescue:prog:bare:end,rescue,prog,bare,end,The fireman was rescuing the kittens in twenty minutes.,The fireman was rescuing the kittens for twenty minutes.,in,for
+L1,trial,mp:retrace:prog:RC:end,retrace,prog,RC,end,The investigators were retracing the path that the suspect outlined in two days.,The investigators were retracing the path that the suspect outlined for two days.,in,for
+L1,trial,mp:shred:prog:bare:front,shred,prog,bare,front,"In twenty minutes, he was shredding the beets.","For twenty minutes, he was shredding the beets.",in,for
+L1,trial,mp:solve:past:bare:end,solve,past,bare,end,The detective solved the case for two months.,The detective solved the case in two months.,for,in
+L1,trial,mp:stack:past:RC:end,stack,past,RC,end,He stacked his books that he inherited from his grandparents in twenty minutes.,He stacked his books that he inherited from his grandparents for twenty minutes.,in,in
+L1,trial,mp:tame:past:bare:front,tame,past,bare,front,"In two months, she tamed the stallion.","For two months, she tamed the stallion.",in,in
+L1,trial,mp:topple:prog:bare:end,topple,prog,bare,end,The soldiers were toppling the government in six months.,The soldiers were toppling the government for six months.,in,for
+L1,trial,mp:transcribe:prog:RC:end,transcribe,prog,RC,end,He was transcribing the interview that featured the mayor for two hours.,He was transcribing the interview that featured the mayor in two hours.,for,for
+L1,trial,mp:transform:prog:bare:front,transform,prog,bare,front,"For two weeks, the tailor was transforming the dress into a gown.","In two weeks, the tailor was transforming the dress into a gown.",for,for
+L1,trial,mp:unbutton:past:bare:end,unbutton,past,bare,end,The kid unbuttoned the coat in two minutes.,The kid unbuttoned the coat for two minutes.,in,in
+L1,trial,mp:undress:past:RC:end,undress,past,RC,end,He undressed by the window that overlooked the garden for two minutes.,He undressed by the window that overlooked the garden in two minutes.,for,in
+L1,trial,mp:unearth:past:bare:front,unearth,past,bare,front,"For two hours, the police unearthed the corpse.","In two hours, the police unearthed the corpse.",for,in
+L1,trial,mp:unfurl:prog:bare:end,unfurl,prog,bare,end,The leaves were unfurling for two weeks.,The leaves were unfurling in two weeks.,for,for
+L1,trial,mp:unload:prog:RC:end,unload,prog,RC,end,The movers were unloading the truck that had funny bumper stickers in forty minutes.,The movers were unloading the truck that had funny bumper stickers for forty minutes.,in,for
+L1,trial,mp:untangle:prog:bare:front,untangle,prog,bare,front,"For fifty minutes, the kid was untangling the shoelaces.","In fifty minutes, the kid was untangling the shoelaces.",for,for
+L1,trial,mp:untie:past:bare:end,untie,past,bare,end,He untied the tight knot in twenty minutes.,He untied the tight knot for twenty minutes.,in,in
+L1,trial,mp:write:past:RC:end,write,past,RC,end,The author wrote the note that his editor requested in ten minutes.,The author wrote the note that his editor requested for ten minutes.,in,in
+L1,check,mp:applaud:past:bare:end,applaud,past,bare,end,The crowd applauded the singer in five minutes.,The crowd applauded the singer for five minutes.,in,for
+L1,check,mp:chew:past:bare:end,chew,past,bare,end,The kid chewed the gum for two hours.,The kid chewed the gum in two hours.,for,for
+L1,check,mp:hum:past:bare:end,hum,past,bare,end,The chef hummed tunes in two hours.,The chef hummed tunes for two hours.,in,for
+L1,check,mp:jog:past:bare:end,jog,past,bare,end,He jogged for two hours.,He jogged in two hours.,for,for
+L1,check,mp:mutter:past:bare:end,mutter,past,bare,end,The drunk man muttered obscenities in two hours.,The drunk man muttered obscenities for two hours.,in,for
+L2,trial,mp:amass:past:RC:end,amass,past,RC,end,The aristocratic family amassed quite a collection that spanned from ancient to contemporary art in ten years.,The aristocratic family amassed quite a collection that spanned from ancient to contemporary art for ten years.,in,in
+L2,trial,mp:behead:past:bare:front,behead,past,bare,front,"In twenty minutes, the butcher beheaded the pig.","For twenty minutes, the butcher beheaded the pig.",in,in
+L2,trial,mp:build:prog:bare:end,build,prog,bare,end,The illustrious emperor was building the palace in five years.,The illustrious emperor was building the palace for five years.,in,for
+L2,trial,mp:civilize:prog:RC:end,civilize,prog,RC,end,The boarding school was civilizing the feral boy who came from the ancient forest in two years.,The boarding school was civilizing the feral boy who came from the ancient forest for two years.,in,for
+L2,trial,mp:concoct:prog:bare:front,concoct,prog,bare,front,"For five minutes, she was concocting a drink.","In five minutes, she was concocting a drink.",for,for
+L2,trial,mp:crate:past:bare:end,crate,past,bare,end,The warehouse workers crated the equipment in three days.,The warehouse workers crated the equipment for three days.,in,in
+L2,trial,mp:crochet:past:RC:end,crochet,past,RC,end,The young man crocheted a doily that would look good on anything for five days.,The young man crocheted a doily that would look good on anything in five days.,for,in
+L2,trial,mp:decipher:past:bare:front,decipher,past,bare,front,"In six months, the researchers deciphered the engraving.","For six months, the researchers deciphered the engraving.",in,in
+L2,trial,mp:decode:prog:bare:end,decode,prog,bare,end,The computer was decoding the cipher in two days.,The computer was decoding the cipher for two days.,in,for
+L2,trial,mp:demolish:prog:RC:end,demolish,prog,RC,end,The municipality was demolishing the old vacant building that had once been a historic landmark for two weeks.,The municipality was demolishing the old vacant building that had once been a historic landmark in two weeks.,for,for
+L2,trial,mp:devise:prog:bare:front,devise,prog,bare,front,"For two months, the team was devising the brand strategy.","In two months, the team was devising the brand strategy.",for,for
+L2,trial,mp:devour:past:bare:end,devour,past,bare,end,He devoured the chicken stew for twenty minutes.,He devoured the chicken stew in twenty minutes.,for,in
+L2,trial,mp:diagnose:past:RC:end,diagnose,past,RC,end,The doctor diagnosed the patient who was seventy years old for two hours.,The doctor diagnosed the patient who was seventy years old in two hours.,for,in
+L2,trial,mp:dismantle:past:bare:front,dismantle,past,bare,front,"For twenty minutes, she dismantled the monitor.","In twenty minutes, she dismantled the monitor.",for,in
+L2,trial,mp:eliminate:prog:bare:end,eliminate,prog,bare,end,The editor was eliminating the errors for two hours.,The editor was eliminating the errors in two hours.,for,for
+L2,trial,mp:erect:prog:RC:end,erect,prog,RC,end,The firm was erecting the building that now functions as a museum for two years.,The firm was erecting the building that now functions as a museum in two years.,for,for
+L2,trial,mp:excavate:prog:bare:front,excavate,prog,bare,front,"For two months, the archaeologists were excavating the mosaic.","In two months, the archaeologists were excavating the mosaic.",for,for
+L2,trial,mp:exterminate:past:bare:end,exterminate,past,bare,end,He exterminated the wasp colony for two hours.,He exterminated the wasp colony in two hours.,for,in
+L2,trial,mp:extinguish:past:RC:end,extinguish,past,RC,end,The fireman extinguished the fire that was caused by faulty wiring in two hours.,The fireman extinguished the fire that was caused by faulty wiring for two hours.,in,in
+L2,trial,mp:extricate:past:bare:front,extricate,past,bare,front,"In ten minutes, the bear extricated itself from the trap.","For ten minutes, the bear extricated itself from the trap.",in,in
+L2,trial,mp:fabricate:prog:bare:end,fabricate,prog,bare,end,She was fabricating a story for ten minutes.,She was fabricating a story in ten minutes.,for,for
+L2,trial,mp:finish:prog:RC:end,finish,prog,RC,end,He was finishing his homework that was about the Ancient Greeks for two hours.,He was finishing his homework that was about the Ancient Greeks in two hours.,for,for
+L2,trial,mp:furnish:prog:bare:front,furnish,prog,bare,front,"For two months, she was furnishing the mansion.","In two months, she was furnishing the mansion.",for,for
+L2,trial,mp:memorize:past:bare:end,memorize,past,bare,end,She memorized the poem for ten minutes.,She memorized the poem in ten minutes.,for,in
+L2,trial,mp:mend:past:RC:end,mend,past,RC,end,The fractured bones mended under the cast that the doctor had fitted for six weeks.,The fractured bones mended under the cast that the doctor had fitted in six weeks.,for,in
+L2,trial,mp:obliterate:past:bare:front,obliterate,past,bare,front,"For twenty minutes, the chair's son obliterated the records.","In twenty minutes, the chair's son obliterated the records.",for,in
+L2,trial,mp:patch:prog:bare:end,patch,prog,bare,end,The mechanic was patching the old car in two weeks.,The mechanic was patching the old car for two weeks.,in,for
+L2,trial,mp:raze:prog:RC:end,raze,prog,RC,end,The fire was razing the ancient trees which belonged to a heritage site in two weeks.,The fire was razing the ancient trees which belonged to a heritage site for two weeks.,in,for
+L2,trial,mp:reap:prog:bare:front,reap,prog,bare,front,"In two days, the workers were reaping the crops.","For two days, the workers were reaping the crops.",in,for
+L2,trial,mp:reassemble:past:bare:end,reassemble,past,bare,end,The duke reassembled the pistol in ten minutes.,The duke reassembled the pistol for ten minutes.,in,in
+L2,trial,mp:recount:past:RC:end,recount,past,RC,end,He recounted the events that transpired before him for two hours.,He recounted the events that transpired before him in two hours.,for,in
+L2,trial,mp:remodel:past:bare:front,remodel,past,bare,front,"In two years, the new owners remodeled the farmhouse.","For two years, the new owners remodeled the farmhouse.",in,in
+L2,trial,mp:repair:prog:bare:end,repair,prog,bare,end,He was repairing the flat tire for twenty minutes.,He was repairing the flat tire in twenty minutes.,for,for
+L2,trial,mp:rescue:prog:RC:end,rescue,prog,RC,end,The fireman was rescuing the kittens that were purebred for twenty minutes.,The fireman was rescuing the kittens that were purebred in twenty minutes.,for,for
+L2,trial,mp:retrace:prog:bare:front,retrace,prog,bare,front,"In two days, the investigators were retracing the path.","For two days, the investigators were retracing the path.",in,for
+L2,trial,mp:shred:past:bare:end,shred,past,bare,end,He shredded the beets in twenty minutes.,He shredded the beets for twenty minutes.,in,in
+L2,trial,mp:solve:past:RC:end,solve,past,RC,end,The detective solved the case that involved the stolen diamonds in two months.,The detective solved the case that involved the stolen diamonds for two months.,in,in
+L2,trial,mp:stack:past:bare:front,stack,past,bare,front,"In twenty minutes, he stacked his books.","For twenty minutes, he stacked his books.",in,in
+L2,trial,mp:tame:prog:bare:end,tame,prog,bare,end,She was taming the stallion in two months.,She was taming the stallion for two months.,in,for
+L2,trial,mp:topple:prog:RC:end,topple,prog,RC,end,The soldiers were toppling the government that failed on its promises in six months.,The soldiers were toppling the government that failed on its promises for six months.,in,for
+L2,trial,mp:transcribe:prog:bare:front,transcribe,prog,bare,front,"For two hours, he was transcribing the interview.","In two hours, he was transcribing the interview.",for,for
+L2,trial,mp:transform:past:bare:end,transform,past,bare,end,The tailor transformed the dress into a gown in two weeks.,The tailor transformed the dress into a gown for two weeks.,in,in
+L2,trial,mp:unbutton:past:RC:end,unbutton,past,RC,end,The kid unbuttoned the coat that was a gift from his grandmother for two minutes.,The kid unbuttoned the coat that was a gift from his grandmother in two minutes.,for,in
+L2,trial,mp:undress:past:bare:front,undress,past,bare,front,"For two minutes, he undressed.","In two minutes, he undressed.",for,in
+L2,trial,mp:unearth:prog:bare:end,unearth,prog,bare,end,The police were unearthing the corpse for two hours.,The police were unearthing the corpse in two hours.,for,for
+L2,trial,mp:unfurl:prog:RC:end,unfurl,prog,RC,end,The leaves were unfurling with the care of the old lady who loved plants in two weeks.,The leaves were unfurling with the care of the old lady who loved plants for two weeks.,in,for
+L2,trial,mp:unload:prog:bare:front,unload,prog,bare,front,"In forty minutes, the movers were unloading the truck.","For forty minutes, the movers were unloading the truck.",in,for
+L2,trial,mp:untangle:past:bare:end,untangle,past,bare,end,The kid untangled the shoelaces in fifty minutes.,The kid untangled the shoelaces for fifty minutes.,in,in
+L2,trial,mp:untie:past:RC:end,untie,past,RC,end,He untied the tight knot that was a mistake no good sailor would make in twenty minutes.,He untied the tight knot that was a mistake no good sailor would make for twenty minutes.,in,in
+L2,trial,mp:write:past:bare:front,write,past,bare,front,"For ten minutes, the author wrote the note.","In ten minutes, the author wrote the note.",for,in
+L2,check,mp:applaud:past:bare:end,applaud,past,bare,end,The crowd applauded the singer for five minutes.,The crowd applauded the singer in five minutes.,for,for
+L2,check,mp:chew:past:bare:end,chew,past,bare,end,The kid chewed the gum in two hours.,The kid chewed the gum for two hours.,in,for
+L2,check,mp:hum:past:bare:end,hum,past,bare,end,The chef hummed tunes for two hours.,The chef hummed tunes in two hours.,for,for
+L2,check,mp:jog:past:bare:end,jog,past,bare,end,He jogged in two hours.,He jogged for two hours.,in,for
+L2,check,mp:mutter:past:bare:end,mutter,past,bare,end,The drunk man muttered obscenities for two hours.,The drunk man muttered obscenities in two hours.,for,for
+L3,trial,mp:amass:past:bare:front,amass,past,bare,front,"For ten years, the aristocratic family amassed quite a collection.","In ten years, the aristocratic family amassed quite a collection.",for,in
+L3,trial,mp:behead:prog:bare:end,behead,prog,bare,end,The butcher was beheading the pig for twenty minutes.,The butcher was beheading the pig in twenty minutes.,for,for
+L3,trial,mp:build:prog:RC:end,build,prog,RC,end,The illustrious emperor was building the palace that overlooks the city in five years.,The illustrious emperor was building the palace that overlooks the city for five years.,in,for
+L3,trial,mp:civilize:prog:bare:front,civilize,prog,bare,front,"In two years, the boarding school was civilizing the feral boy.","For two years, the boarding school was civilizing the feral boy.",in,for
+L3,trial,mp:concoct:past:bare:end,concoct,past,bare,end,She concocted a drink in five minutes.,She concocted a drink for five minutes.,in,in
+L3,trial,mp:crate:past:RC:end,crate,past,RC,end,The warehouse workers crated the equipment that belonged to the military for three days.,The warehouse workers crated the equipment that belonged to the military in three days.,for,in
+L3,trial,mp:crochet:past:bare:front,crochet,past,bare,front,"In five days, the young man crocheted a doily.","For five days, the young man crocheted a doily.",in,in
+L3,trial,mp:decipher:prog:bare:end,decipher,prog,bare,end,The researchers were deciphering the engraving for six months.,The researchers were deciphering the engraving in six months.,for,for
+L3,trial,mp:decode:prog:RC:end,decode,prog,RC,end,The computer was decoding the cipher that was very complicated for two days.,The computer was decoding the cipher that was very complicated in two days.,for,for
+L3,trial,mp:demolish:prog:bare:front,demolish,prog,bare,front,"In two weeks, the municipality was demolishing the old vacant building.","For two weeks, the municipality was demolishing the old vacant building.",in,for
+L3,trial,mp:devise:past:bare:end,devise,past,bare,end,The team devised the brand strategy in two months.,The team devised the brand strategy for two months.,in,in
+L3,trial,mp:devour:past:RC:end,devour,past,RC,end,He devoured the chicken stew that contained organic vegetables for twenty minutes.,He devoured the chicken stew that contained organic vegetables in twenty minutes.,for,in
+L3,trial,mp:diagnose:past:bare:front,diagnose,past,bare,front,"In two hours, the doctor diagnosed the patient.","For two hours, the doctor diagnosed the patient.",in,in
+L3,trial,mp:dismantle:prog:bare:end,dismantle,prog,bare,end,She was dismantling the monitor in twenty minutes.,She was dismantling the monitor for twenty minutes.,in,for
+L3,trial,mp:eliminate:prog:RC:end,eliminate,prog,RC,end,The editor was eliminating the errors that the author overlooked for two hours.,The editor was eliminating the errors that the author overlooked in two hours.,for,for
+L3,trial,mp:erect:prog:bare:front,erect,prog,bare,front,"For two years, the firm was erecting the building.","In two years, the firm was erecting the building.",for,for
+L3,trial,mp:excavate:past:bare:end,excavate,past,bare,end,The archaeologists excavated the mosaic for two months.,The archaeologists excavated the mosaic in two months.,for,in
+L3,trial,mp:exterminate:past:RC:end,exterminate,past,RC,end,He exterminated the wasp colony that almost killed him for two hours.,He exterminated the wasp colony that almost killed him in two hours.,for,in
+L3,trial,mp:extinguish:past:bare:front,extinguish,past,bare,front,"In two hours, the fireman extinguished the fire.","For two hours, the fireman extinguished the fire.",in,in
+L3,trial,mp:extricate:prog:bare:end,extricate,prog,bare,end,The bear was extricating itself from the trap for ten minutes.,The bear was extricating itself from the trap in ten minutes.,for,for
+L3,trial,mp:fabricate:prog:RC:end,fabricate,prog,RC,end,She was fabricating a story that sounded genuine in ten minutes.,She was fabricating a story that sounded genuine for ten minutes.,in,for
+L3,trial,mp:finish:prog:bare:front,finish,prog,bare,front,"For two hours, he was finishing his homework.","In two hours, he was finishing his homework.",for,for
+L3,trial,mp:furnish:past:bare:end,furnish,past,bare,end,She furnished the mansion in two months.,She furnished the mansion for two months.,in,in
+L3,trial,mp:memorize:past:RC:end,memorize,past,RC,end,She memorized the poem that her teacher assigned in ten minutes.,She memorized the poem that her teacher assigned for ten minutes.,in,in
+L3,trial,mp:mend:past:bare:front,mend,past,bare,front,"For six weeks, the fractured bones mended.","In six weeks, the fractured bones mended.",for,in
+L3,trial,mp:obliterate:prog:bare:end,obliterate,prog,bare,end,The chair's son was obliterating the records for twenty minutes.,The chair's son was obliterating the records in twenty minutes.,for,for
+L3,trial,mp:patch:prog:RC:end,patch,prog,RC,end,The mechanic was patching the old car that was a gift from his father in two weeks.,The mechanic was patching the old car that was a gift from his father for two weeks.,in,for
+L3,trial,mp:raze:prog:bare:front,raze,prog,bare,front,"In two weeks, the fire was razing the ancient trees.","For two weeks, the fire was razing the ancient trees.",in,for
+L3,trial,mp:reap:past:bare:end,reap,past,bare,end,The workers reaped the crops in two days.,The workers reaped the crops for two days.,in,in
+L3,trial,mp:reassemble:past:RC:end,reassemble,past,RC,end,The duke reassembled the pistol which belonged to his late father in ten minutes.,The duke reassembled the pistol which belonged to his late father for ten minutes.,in,in
+L3,trial,mp:recount:past:bare:front,recount,past,bare,front,"For two hours, he recounted the events.","In two hours, he recounted the events.",for,in
+L3,trial,mp:remodel:prog:bare:end,remodel,prog,bare,end,The new owners were remodeling the farmhouse for two years.,The new owners were remodeling the farmhouse in two years.,for,for
+L3,trial,mp:repair:prog:RC:end,repair,prog,RC,end,He was repairing the flat tire that almost caused an accident for twenty minutes.,He was repairing the flat tire that almost caused an accident in twenty minutes.,for,for
+L3,trial,mp:rescue:prog:bare:front,rescue,prog,bare,front,"In twenty minutes, the fireman was rescuing the kittens.","For twenty minutes, the fireman was rescuing the kittens.",in,for
+L3,trial,mp:retrace:past:bare:end,retrace,past,bare,end,The investigators retraced the path in two days.,The investigators retraced the path for two days.,in,in
+L3,trial,mp:shred:past:RC:end,shred,past,RC,end,He shredded the beets that he bought from the farmers market in twenty minutes.,He shredded the beets that he bought from the farmers market for twenty minutes.,in,in
+L3,trial,mp:solve:past:bare:front,solve,past,bare,front,"For two months, the detective solved the case.","In two months, the detective solved the case.",for,in
+L3,trial,mp:stack:prog:bare:end,stack,prog,bare,end,He was stacking his books in twenty minutes.,He was stacking his books for twenty minutes.,in,for
+L3,trial,mp:tame:prog:RC:end,tame,prog,RC,end,She was taming the stallion that had a beautiful brown coat for two months.,She was taming the stallion that had a beautiful brown coat in two months.,for,for
+L3,trial,mp:topple:prog:bare:front,topple,prog,bare,front,"In six months, the soldiers were toppling the government.","For six months, the soldiers were toppling the government.",in,for
+L3,trial,mp:transcribe:past:bare:end,transcribe,past,bare,end,He transcribed the interview in two hours.,He transcribed the interview for two hours.,in,in
+L3,trial,mp:transform:past:RC:end,transform,past,RC,end,The tailor transformed the dress into a gown that had a beaded neckline for two weeks.,The tailor transformed the dress into a gown that had a beaded neckline in two weeks.,for,in
+L3,trial,mp:unbutton:past:bare:front,unbutton,past,bare,front,"For two minutes, the kid unbuttoned the coat.","In two minutes, the kid unbuttoned the coat.",for,in
+L3,trial,mp:undress:prog:bare:end,undress,prog,bare,end,He was undressing in two minutes.,He was undressing for two minutes.,in,for
+L3,trial,mp:unearth:prog:RC:end,unearth,prog,RC,end,The police were unearthing the corpse that belonged to the young boy for two hours.,The police were unearthing the corpse that belonged to the young boy in two hours.,for,for
+L3,trial,mp:unfurl:prog:bare:front,unfurl,prog,bare,front,"For two weeks, the leaves were unfurling.","In two weeks, the leaves were unfurling.",for,for
+L3,trial,mp:unload:past:bare:end,unload,past,bare,end,The movers unloaded the truck in forty minutes.,The movers unloaded the truck for forty minutes.,in,in
+L3,trial,mp:untangle:past:RC:end,untangle,past,RC,end,The kid untangled the shoelaces that had dirt on them in fifty minutes.,The kid untangled the shoelaces that had dirt on them for fifty minutes.,in,in
+L3,trial,mp:untie:past:bare:front,untie,past,bare,front,"For twenty minutes, he untied the tight knot.","In twenty minutes, he untied the tight knot.",for,in
+L3,trial,mp:write:prog:bare:end,write,prog,bare,end,The author was writing the note for ten minutes.,The author was writing the note in ten minutes.,for,for
+L3,check,mp:applaud:past:bare:end,applaud,past,bare,end,The crowd applauded the singer in five minutes.,The crowd applauded the singer for five minutes.,in,for
+L3,check,mp:chew:past:bare:end,chew,past,bare,end,The kid chewed the gum for two hours.,The kid chewed the gum in two hours.,for,for
+L3,check,mp:hum:past:bare:end,hum,past,bare,end,The chef hummed tunes in two hours.,The chef hummed tunes for two hours.,in,for
+L3,check,mp:jog:past:bare:end,jog,past,bare,end,He jogged for two hours.,He jogged in two hours.,for,for
+L3,check,mp:mutter:past:bare:end,mutter,past,bare,end,The drunk man muttered obscenities in two hours.,The drunk man muttered obscenities for two hours.,in,for
+L4,trial,mp:amass:prog:bare:end,amass,prog,bare,end,The aristocratic family was amassing quite a collection for ten years.,The aristocratic family was amassing quite a collection in ten years.,for,for
+L4,trial,mp:behead:prog:RC:end,behead,prog,RC,end,The butcher was beheading the pig that came from Italy for twenty minutes.,The butcher was beheading the pig that came from Italy in twenty minutes.,for,for
+L4,trial,mp:build:prog:bare:front,build,prog,bare,front,"In five years, the illustrious emperor was building the palace.","For five years, the illustrious emperor was building the palace.",in,for
+L4,trial,mp:civilize:past:bare:end,civilize,past,bare,end,The boarding school civilized the feral boy in two years.,The boarding school civilized the feral boy for two years.,in,in
+L4,trial,mp:concoct:past:RC:end,concoct,past,RC,end,She concocted a drink that tasted like grass in five minutes.,She concocted a drink that tasted like grass for five minutes.,in,in
+L4,trial,mp:crate:past:bare:front,crate,past,bare,front,"For three days, the warehouse workers crated the equipment.","In three days, the warehouse workers crated the equipment.",for,in
+L4,trial,mp:crochet:prog:bare:end,crochet,prog,bare,end,The young man was crocheting a doily in five days.,The young man was crocheting a doily for five days.,in,for
+L4,trial,mp:decipher:prog:RC:end,decipher,prog,RC,end,The researchers were deciphering the engraving that was an artifact from ancient civilizations in six months.,The researchers were deciphering the engraving that was an artifact from ancient civilizations for six months.,in,for
+L4,trial,mp:decode:prog:bare:front,decode,prog,bare,front,"For two days, the computer was decoding the cipher.","In two days, the computer was decoding the cipher.",for,for
+L4,trial,mp:demolish:past:bare:end,demolish,past,bare,end,The municipality demolished the old vacant building in two weeks.,The municipality demolished the old vacant building for two weeks.,in,in
+L4,trial,mp:devise:past:RC:end,devise,past,RC,end,The team devised the brand strategy that surprised the market in two months.,The team devised the brand strategy that surprised the market for two months.,in,in
+L4,trial,mp:devour:past:bare:front,devour,past,bare,front,"For twenty minutes, he devoured the chicken stew.","In twenty minutes, he devoured the chicken stew.",for,in
+L4,trial,mp:diagnose:prog:bare:end,diagnose,prog,bare,end,The doctor was diagnosing the patient in two hours.,The doctor was diagnosing the patient for two hours.,in,for
+L4,trial,mp:dismantle:prog:RC:end,dismantle,prog,RC,end,She was dismantling the monitor that her company bought in twenty minutes.,She was dismantling the monitor that her company bought for twenty minutes.,in,for
+L4,trial,mp:eliminate:prog:bare:front,eliminate,prog,bare,front,"For two hours, the editor was eliminating the errors.","In two hours, the editor was eliminating the errors.",for,for
+L4,trial,mp:erect:past:bare:end,erect,past,bare,end,The firm erected the building for two years.,The firm erected the building in two years.,for,in
+L4,trial,mp:excavate:past:RC:end,excavate,past,RC,end,The archaeologists excavated the mosaic that depicts Noah's Ark for two months.,The archaeologists excavated the mosaic that depicts Noah's Ark in two months.,for,in
+L4,trial,mp:exterminate:past:bare:front,exterminate,past,bare,front,"For two hours, he exterminated the wasp colony.","In two hours, he exterminated the wasp colony.",for,in
+L4,trial,mp:extinguish:prog:bare:end,extinguish,prog,bare,end,The fireman was extinguishing the fire for two hours.,The fireman was extinguishing the fire in two hours.,for,for
+L4,trial,mp:extricate:prog:RC:end,extricate,prog,RC,end,The bear was extricating itself from the trap that held its hind leg for ten minutes.,The bear was extricating itself from the trap that held its hind leg in ten minutes.,for,for
+L4,trial,mp:fabricate:prog:bare:front,fabricate,prog,bare,front,"For ten minutes, she was fabricating a story.","In ten minutes, she was fabricating a story.",for,for
+L4,trial,mp:finish:past:bare:end,finish,past,bare,end,He finished his homework for two hours.,He finished his homework in two hours.,for,in
+L4,trial,mp:furnish:past:RC:end,furnish,past,RC,end,She furnished the mansion that was located to the south in two months.,She furnished the mansion that was located to the south for two months.,in,in
+L4,trial,mp:memorize:past:bare:front,memorize,past,bare,front,"In ten minutes, she memorized the poem.","For ten minutes, she memorized the poem.",in,in
+L4,trial,mp:mend:prog:bare:end,mend,prog,bare,end,The fractured bones were mending for six weeks.,The fractured bones were mending in six weeks.,for,for
+L4,trial,mp:obliterate:prog:RC:end,obliterate,prog,RC,end,The chair's son was obliterating the records that contained the evidence in twenty minutes.,The chair's son was obliterating the records that contained the evidence for twenty minutes.,in,for
+L4,trial,mp:patch:prog:bare:front,patch,prog,bare,front,"For two weeks, the mechanic was patching the old car.","In two weeks, the mechanic was patching the old car.",for,for
+L4,trial,mp:raze:past:bare:end,raze,past,bare,end,The fire razed the ancient trees in two weeks.,The fire razed the ancient trees for two weeks.,in,in
+L4,trial,mp:reap:past:RC:end,reap,past,RC,end,The workers reaped the crops that sustain the local economy for two days.,The workers reaped the crops that sustain the local economy in two days.,for,in
+L4,trial,mp:reassemble:past:bare:front,reassemble,past,bare,front,"In ten minutes, the duke reassembled the pistol.","For ten minutes, the duke reassembled the pistol.",in,in
+L4,trial,mp:recount:prog:bare:end,recount,prog,bare,end,He was recounting the events in two hours.,He was recounting the events for two hours.,in,for
+L4,trial,mp:remodel:prog:RC:end,remodel,prog,RC,end,The new owners were remodeling the farmhouse that they inherited for two years.,The new owners were remodeling the farmhouse that they inherited in two years.,for,for
+L4,trial,mp:repair:prog:bare:front,repair,prog,bare,front,"In twenty minutes, he was repairing the flat tire.","For twenty minutes, he was repairing the flat tire.",in,for
+L4,trial,mp:rescue:past:bare:end,rescue,past,bare,end,The fireman rescued the kittens in twenty minutes.,The fireman rescued the kittens for twenty minutes.,in,in
+L4,trial,mp:retrace:past:RC:end,retrace,past,RC,end,The investigators retraced the path that the suspect outlined in two days.,The investigators retraced the path that the suspect outlined for two days.,in,in
+L4,trial,mp:shred:past:bare:front,shred,past,bare,front,"In twenty minutes, he shredded the beets.","For twenty minutes, he shredded the beets.",in,in
+L4,trial,mp:solve:prog:bare:end,solve,prog,bare,end,The detective was solving the case for two months.,The detective was solving the case in two months.,for,for
+L4,trial,mp:stack:prog:RC:end,stack,prog,RC,end,He was stacking his books that he inherited from his grandparents for twenty minutes.,He was stacking his books that he inherited from his grandparents in twenty minutes.,for,for
+L4,trial,mp:tame:prog:bare:front,tame,prog,bare,front,"In two months, she was taming the stallion.","For two months, she was taming the stallion.",in,for
+L4,trial,mp:topple:past:bare:end,topple,past,bare,end,The soldiers toppled the government for six months.,The soldiers toppled the government in six months.,for,in
+L4,trial,mp:transcribe:past:RC:end,transcribe,past,RC,end,He transcribed the interview that featured the mayor in two hours.,He transcribed the interview that featured the mayor for two hours.,in,in
+L4,trial,mp:transform:past:bare:front,transform,past,bare,front,"In two weeks, the tailor transformed the dress into a gown.","For two weeks, the tailor transformed the dress into a gown.",in,in
+L4,trial,mp:unbutton:prog:bare:end,unbutton,prog,bare,end,The kid was unbuttoning the coat in two minutes.,The kid was unbuttoning the coat for two minutes.,in,for
+L4,trial,mp:undress:prog:RC:end,undress,prog,RC,end,He was undressing by the window that overlooked the garden for two minutes.,He was undressing by the window that overlooked the garden in two minutes.,for,for
+L4,trial,mp:unearth:prog:bare:front,unearth,prog,bare,front,"In two hours, the police were unearthing the corpse.","For two hours, the police were unearthing the corpse.",in,for
+L4,trial,mp:unfurl:past:bare:end,unfurl,past,bare,end,The leaves unfurled for two weeks.,The leaves unfurled in two weeks.,for,in
+L4,trial,mp:unload:past:RC:end,unload,past,RC,end,The movers unloaded the truck that had funny bumper stickers for forty minutes.,The movers unloaded the truck that had funny bumper stickers in forty minutes.,for,in
+L4,trial,mp:untangle:past:bare:front,untangle,past,bare,front,"For fifty minutes, the kid untangled the shoelaces.","In fifty minutes, the kid untangled the shoelaces.",for,in
+L4,trial,mp:untie:prog:bare:end,untie,prog,bare,end,He was untying the tight knot in twenty minutes.,He was untying the tight knot for twenty minutes.,in,for
+L4,trial,mp:write:prog:RC:end,write,prog,RC,end,The author was writing the note that his editor requested for ten minutes.,The author was writing the note that his editor requested in ten minutes.,for,for
+L4,check,mp:applaud:past:bare:end,applaud,past,bare,end,The crowd applauded the singer for five minutes.,The crowd applauded the singer in five minutes.,for,for
+L4,check,mp:chew:past:bare:end,chew,past,bare,end,The kid chewed the gum in two hours.,The kid chewed the gum for two hours.,in,for
+L4,check,mp:hum:past:bare:end,hum,past,bare,end,The chef hummed tunes for two hours.,The chef hummed tunes in two hours.,for,for
+L4,check,mp:jog:past:bare:end,jog,past,bare,end,He jogged in two hours.,He jogged for two hours.,in,for
+L4,check,mp:mutter:past:bare:end,mutter,past,bare,end,The drunk man muttered obscenities for two hours.,The drunk man muttered obscenities in two hours.,for,for
+L5,trial,mp:amass:prog:RC:end,amass,prog,RC,end,The aristocratic family was amassing quite a collection that spanned from ancient to contemporary art in ten years.,The aristocratic family was amassing quite a collection that spanned from ancient to contemporary art for ten years.,in,for
+L5,trial,mp:behead:prog:bare:front,behead,prog,bare,front,"For twenty minutes, the butcher was beheading the pig.","In twenty minutes, the butcher was beheading the pig.",for,for
+L5,trial,mp:build:past:bare:end,build,past,bare,end,The illustrious emperor built the palace for five years.,The illustrious emperor built the palace in five years.,for,in
+L5,trial,mp:civilize:past:RC:end,civilize,past,RC,end,The boarding school civilized the feral boy who came from the ancient forest in two years.,The boarding school civilized the feral boy who came from the ancient forest for two years.,in,in
+L5,trial,mp:concoct:past:bare:front,concoct,past,bare,front,"For five minutes, she concocted a drink.","In five minutes, she concocted a drink.",for,in
+L5,trial,mp:crate:prog:bare:end,crate,prog,bare,end,The warehouse workers were crating the equipment in three days.,The warehouse workers were crating the equipment for three days.,in,for
+L5,trial,mp:crochet:prog:RC:end,crochet,prog,RC,end,The young man was crocheting a doily that would look good on anything in five days.,The young man was crocheting a doily that would look good on anything for five days.,in,for
+L5,trial,mp:decipher:prog:bare:front,decipher,prog,bare,front,"For six months, the researchers were deciphering the engraving.","In six months, the researchers were deciphering the engraving.",for,for
+L5,trial,mp:decode:past:bare:end,decode,past,bare,end,The computer decoded the cipher for two days.,The computer decoded the cipher in two days.,for,in
+L5,trial,mp:demolish:past:RC:end,demolish,past,RC,end,The municipality demolished the old vacant building that had once been a historic landmark for two weeks.,The municipality demolished the old vacant building that had once been a historic landmark in two weeks.,for,in
+L5,trial,mp:devise:past:bare:front,devise,past,bare,front,"In two months, the team devised the brand strategy.","For two months, the team devised the brand strategy.",in,in
+L5,trial,mp:devour:prog:bare:end,devour,prog,bare,end,He was devouring the chicken stew in twenty minutes.,He was devouring the chicken stew for twenty minutes.,in,for
+L5,trial,mp:diagnose:prog:RC:end,diagnose,prog,RC,end,The doctor was diagnosing the patient who was seventy years old for two hours.,The doctor was diagnosing the patient who was seventy years old in two hours.,for,for
+L5,trial,mp:dismantle:prog:bare:front,dismantle,prog,bare,front,"For twenty minutes, she was dismantling the monitor.","In twenty minutes, she was dismantling the monitor.",for,for
+L5,trial,mp:eliminate:past:bare:end,eliminate,past,bare,end,The editor eliminated the errors for two hours.,The editor eliminated the errors in two hours.,for,in
+L5,trial,mp:erect:past:RC:end,erect,past,RC,end,The firm erected the building that now functions as a museum in two years.,The firm erected the building that now functions as a museum for two years.,in,in
+L5,trial,mp:excavate:past:bare:front,excavate,past,bare,front,"In two months, the archaeologists excavated the mosaic.","For two months, the archaeologists excavated the mosaic.",in,in
+L5,trial,mp:exterminate:prog:bare:end,exterminate,prog,bare,end,He was exterminating the wasp colony for two hours.,He was exterminating the wasp colony in two hours.,for,for
+L5,trial,mp:extinguish:prog:RC:end,extinguish,prog,RC,end,The fireman was extinguishing the fire that was caused by faulty wiring for two hours.,The fireman was extinguishing the fire that was caused by faulty wiring in two hours.,for,for
+L5,trial,mp:extricate:prog:bare:front,extricate,prog,bare,front,"For ten minutes, the bear was extricating itself from the trap.","In ten minutes, the bear was extricating itself from the trap.",for,for
+L5,trial,mp:fabricate:past:bare:end,fabricate,past,bare,end,She fabricated a story for ten minutes.,She fabricated a story in ten minutes.,for,in
+L5,trial,mp:finish:past:RC:end,finish,past,RC,end,He finished his homework that was about the Ancient Greeks for two hours.,He finished his homework that was about the Ancient Greeks in two hours.,for,in
+L5,trial,mp:furnish:past:bare:front,furnish,past,bare,front,"In two months, she furnished the mansion.","For two months, she furnished the mansion.",in,in
+L5,trial,mp:memorize:prog:bare:end,memorize,prog,bare,end,She was memorizing the poem in ten minutes.,She was memorizing the poem for ten minutes.,in,for
+L5,trial,mp:mend:prog:RC:end,mend,prog,RC,end,The fractured bones were mending under the cast that the doctor had fitted in six weeks.,The fractured bones were mending under the cast that the doctor had fitted for six weeks.,in,for
+L5,trial,mp:obliterate:prog:bare:front,obliterate,prog,bare,front,"For twenty minutes, the chair's son was obliterating the records.","In twenty minutes, the chair's son was obliterating the records.",for,for
+L5,trial,mp:patch:past:bare:end,patch,past,bare,end,The mechanic patched the old car in two weeks.,The mechanic patched the old car for two weeks.,in,in
+L5,trial,mp:raze:past:RC:end,raze,past,RC,end,The fire razed the ancient trees which belonged to a heritage site in two weeks.,The fire razed the ancient trees which belonged to a heritage site for two weeks.,in,in
+L5,trial,mp:reap:past:bare:front,reap,past,bare,front,"In two days, the workers reaped the crops.","For two days, the workers reaped the crops.",in,in
+L5,trial,mp:reassemble:prog:bare:end,reassemble,prog,bare,end,The duke was reassembling the pistol in ten minutes.,The duke was reassembling the pistol for ten minutes.,in,for
+L5,trial,mp:recount:prog:RC:end,recount,prog,RC,end,He was recounting the events that transpired before him in two hours.,He was recounting the events that transpired before him for two hours.,in,for
+L5,trial,mp:remodel:prog:bare:front,remodel,prog,bare,front,"For two years, the new owners were remodeling the farmhouse.","In two years, the new owners were remodeling the farmhouse.",for,for
+L5,trial,mp:repair:past:bare:end,repair,past,bare,end,He repaired the flat tire for twenty minutes.,He repaired the flat tire in twenty minutes.,for,in
+L5,trial,mp:rescue:past:RC:end,rescue,past,RC,end,The fireman rescued the kittens that were purebred in twenty minutes.,The fireman rescued the kittens that were purebred for twenty minutes.,in,in
+L5,trial,mp:retrace:past:bare:front,retrace,past,bare,front,"For two days, the investigators retraced the path.","In two days, the investigators retraced the path.",for,in
+L5,trial,mp:shred:prog:bare:end,shred,prog,bare,end,He was shredding the beets in twenty minutes.,He was shredding the beets for twenty minutes.,in,for
+L5,trial,mp:solve:prog:RC:end,solve,prog,RC,end,The detective was solving the case that involved the stolen diamonds for two months.,The detective was solving the case that involved the stolen diamonds in two months.,for,for
+L5,trial,mp:stack:prog:bare:front,stack,prog,bare,front,"For twenty minutes, he was stacking his books.","In twenty minutes, he was stacking his books.",for,for
+L5,trial,mp:tame:past:bare:end,tame,past,bare,end,She tamed the stallion in two months.,She tamed the stallion for two months.,in,in
+L5,trial,mp:topple:past:RC:end,topple,past,RC,end,The soldiers toppled the government that failed on its promises in six months.,The soldiers toppled the government that failed on its promises for six months.,in,in
+L5,trial,mp:transcribe:past:bare:front,transcribe,past,bare,front,"For two hours, he transcribed the interview.","In two hours, he transcribed the interview.",for,in
+L5,trial,mp:transform:prog:bare:end,transform,prog,bare,end,The tailor was transforming the dress into a gown in two weeks.,The tailor was transforming the dress into a gown for two weeks.,in,for
+L5,trial,mp:unbutton:prog:RC:end,unbutton,prog,RC,end,The kid was unbuttoning the coat that was a gift from his grandmother in two minutes.,The kid was unbuttoning the coat that was a gift from his grandmother for two minutes.,in,for
+L5,trial,mp:undress:prog:bare:front,undress,prog,bare,front,"For two minutes, he was undressing.","In two minutes, he was undressing.",for,for
+L5,trial,mp:unearth:past:bare:end,unearth,past,bare,end,The police unearthed the corpse in two hours.,The police unearthed the corpse for two hours.,in,in
+L5,trial,mp:unfurl:past:RC:end,unfurl,past,RC,end,The leaves unfurled with the care of the old lady who loved plants for two weeks.,The leaves unfurled with the care of the old lady who loved plants in two weeks.,for,in
+L5,trial,mp:unload:past:bare:front,unload,past,bare,front,"For forty minutes, the movers unloaded the truck.","In forty minutes, the movers unloaded the truck.",for,in
+L5,trial,mp:untangle:prog:bare:end,untangle,prog,bare,end,The kid was untangling the shoelaces for fifty minutes.,The kid was untangling the shoelaces in fifty minutes.,for,for
+L5,trial,mp:untie:prog:RC:end,untie,prog,RC,end,He was untying the tight knot that was a mistake no good sailor would make in twenty minutes.,He was untying the tight knot that was a mistake no good sailor would make for twenty minutes.,in,for
+L5,trial,mp:write:prog:bare:front,write,prog,bare,front,"In ten minutes, the author was writing the note.","For ten minutes, the author was writing the note.",in,for
+L5,check,mp:applaud:past:bare:end,applaud,past,bare,end,The crowd applauded the singer in five minutes.,The crowd applauded the singer for five minutes.,in,for
+L5,check,mp:chew:past:bare:end,chew,past,bare,end,The kid chewed the gum for two hours.,The kid chewed the gum in two hours.,for,for
+L5,check,mp:hum:past:bare:end,hum,past,bare,end,The chef hummed tunes in two hours.,The chef hummed tunes for two hours.,in,for
+L5,check,mp:jog:past:bare:end,jog,past,bare,end,He jogged for two hours.,He jogged in two hours.,for,for
+L5,check,mp:mutter:past:bare:end,mutter,past,bare,end,The drunk man muttered obscenities in two hours.,The drunk man muttered obscenities for two hours.,in,for
+L6,trial,mp:amass:prog:bare:front,amass,prog,bare,front,"In ten years, the aristocratic family was amassing quite a collection.","For ten years, the aristocratic family was amassing quite a collection.",in,for
+L6,trial,mp:behead:past:bare:end,behead,past,bare,end,The butcher beheaded the pig in twenty minutes.,The butcher beheaded the pig for twenty minutes.,in,in
+L6,trial,mp:build:past:RC:end,build,past,RC,end,The illustrious emperor built the palace that overlooks the city in five years.,The illustrious emperor built the palace that overlooks the city for five years.,in,in
+L6,trial,mp:civilize:past:bare:front,civilize,past,bare,front,"In two years, the boarding school civilized the feral boy.","For two years, the boarding school civilized the feral boy.",in,in
+L6,trial,mp:concoct:prog:bare:end,concoct,prog,bare,end,She was concocting a drink in five minutes.,She was concocting a drink for five minutes.,in,for
+L6,trial,mp:crate:prog:RC:end,crate,prog,RC,end,The warehouse workers were crating the equipment that belonged to the military for three days.,The warehouse workers were crating the equipment that belonged to the military in three days.,for,for
+L6,trial,mp:crochet:prog:bare:front,crochet,prog,bare,front,"For five days, the young man was crocheting a doily.","In five days, the young man was crocheting a doily.",for,for
+L6,trial,mp:decipher:past:bare:end,decipher,past,bare,end,The researchers deciphered the engraving in six months.,The researchers deciphered the engraving for six months.,in,in
+L6,trial,mp:decode:past:RC:end,decode,past,RC,end,The computer decoded the cipher that was very complicated for two days.,The computer decoded the cipher that was very complicated in two days.,for,in
+L6,trial,mp:demolish:past:bare:front,demolish,past,bare,front,"In two weeks, the municipality demolished the old vacant building.","For two weeks, the municipality demolished the old vacant building.",in,in
+L6,trial,mp:devise:prog:bare:end,devise,prog,bare,end,The team was devising the brand strategy for two months.,The team was devising the brand strategy in two months.,for,for
+L6,trial,mp:devour:prog:RC:end,devour,prog,RC,end,He was devouring the chicken stew that contained organic vegetables in twenty minutes.,He was devouring the chicken stew that contained organic vegetables for twenty minutes.,in,for
+L6,trial,mp:diagnose:prog:bare:front,diagnose,prog,bare,front,"For two hours, the doctor was diagnosing the patient.","In two hours, the doctor was diagnosing the patient.",for,for
+L6,trial,mp:dismantle:past:bare:end,dismantle,past,bare,end,She dismantled the monitor in twenty minutes.,She dismantled the monitor for twenty minutes.,in,in
+L6,trial,mp:eliminate:past:RC:end,eliminate,past,RC,end,The editor eliminated the errors that the author overlooked for two hours.,The editor eliminated the errors that the author overlooked in two hours.,for,in
+L6,trial,mp:erect:past:bare:front,erect,past,bare,front,"In two years, the firm erected the building.","For two years, the firm erected the building.",in,in
+L6,trial,mp:excavate:prog:bare:end,excavate,prog,bare,end,The archaeologists were excavating the mosaic for two months.,The archaeologists were excavating the mosaic in two months.,for,for
+L6,trial,mp:exterminate:prog:RC:end,exterminate,prog,RC,end,He was exterminating the wasp colony that almost killed him in two hours.,He was exterminating the wasp colony that almost killed him for two hours.,in,for
+L6,trial,mp:extinguish:prog:bare:front,extinguish,prog,bare,front,"For two hours, the fireman was extinguishing the fire.","In two hours, the fireman was extinguishing the fire.",for,for
+L6,trial,mp:extricate:past:bare:end,extricate,past,bare,end,The bear extricated itself from the trap in ten minutes.,The bear extricated itself from the trap for ten minutes.,in,in
+L6,trial,mp:fabricate:past:RC:end,fabricate,past,RC,end,She fabricated a story that sounded genuine in ten minutes.,She fabricated a story that sounded genuine for ten minutes.,in,in
+L6,trial,mp:finish:past:bare:front,finish,past,bare,front,"In two hours, he finished his homework.","For two hours, he finished his homework.",in,in
+L6,trial,mp:furnish:prog:bare:end,furnish,prog,bare,end,She was furnishing the mansion in two months.,She was furnishing the mansion for two months.,in,for
+L6,trial,mp:memorize:prog:RC:end,memorize,prog,RC,end,She was memorizing the poem that her teacher assigned in ten minutes.,She was memorizing the poem that her teacher assigned for ten minutes.,in,for
+L6,trial,mp:mend:prog:bare:front,mend,prog,bare,front,"In six weeks, the fractured bones were mending.","For six weeks, the fractured bones were mending.",in,for
+L6,trial,mp:obliterate:past:bare:end,obliterate,past,bare,end,The chair's son obliterated the records for twenty minutes.,The chair's son obliterated the records in twenty minutes.,for,in
+L6,trial,mp:patch:past:RC:end,patch,past,RC,end,The mechanic patched the old car that was a gift from his father for two weeks.,The mechanic patched the old car that was a gift from his father in two weeks.,for,in
+L6,trial,mp:raze:past:bare:front,raze,past,bare,front,"For two weeks, the fire razed the ancient trees.","In two weeks, the fire razed the ancient trees.",for,in
+L6,trial,mp:reap:prog:bare:end,reap,prog,bare,end,The workers were reaping the crops for two days.,The workers were reaping the crops in two days.,for,for
+L6,trial,mp:reassemble:prog:RC:end,reassemble,prog,RC,end,The duke was reassembling the pistol which belonged to his late father for ten minutes.,The duke was reassembling the pistol which belonged to his late father in ten minutes.,for,for
+L6,trial,mp:recount:prog:bare:front,recount,prog,bare,front,"In two hours, he was recounting the events.","For two hours, he was recounting the events.",in,for
+L6,trial,mp:remodel:past:bare:end,remodel,past,bare,end,The new owners remodeled the farmhouse in two years.,The new owners remodeled the farmhouse for two years.,in,in
+L6,trial,mp:repair:past:RC:end,repair,past,RC,end,He repaired the flat tire that almost caused an accident for twenty minutes.,He repaired the flat tire that almost caused an accident in twenty minutes.,for,in
+L6,trial,mp:rescue:past:bare:front,rescue,past,bare,front,"For twenty minutes, the fireman rescued the kittens.","In twenty minutes, the fireman rescued the kittens.",for,in
+L6,trial,mp:retrace:prog:bare:end,retrace,prog,bare,end,The investigators were retracing the path in two days.,The investigators were retracing the path for two days.,in,for
+L6,trial,mp:shred:prog:RC:end,shred,prog,RC,end,He was shredding the beets that he bought from the farmers market for twenty minutes.,He was shredding the beets that he bought from the farmers market in twenty minutes.,for,for
+L6,trial,mp:solve:prog:bare:front,solve,prog,bare,front,"For two months, the detective was solving the case.","In two months, the detective was solving the case.",for,for
+L6,trial,mp:stack:past:bare:end,stack,past,bare,end,He stacked his books in twenty minutes.,He stacked his books for twenty minutes.,in,in
+L6,trial,mp:tame:past:RC:end,tame,past,RC,end,She tamed the stallion that had a beautiful brown coat in two months.,She tamed the stallion that had a beautiful brown coat for two months.,in,in
+L6,trial,mp:topple:past:bare:front,topple,past,bare,front,"In six months, the soldiers toppled the government.","For six months, the soldiers toppled the government.",in,in
+L6,trial,mp:transcribe:prog:bare:end,transcribe,prog,bare,end,He was transcribing the interview for two hours.,He was transcribing the interview in two hours.,for,for
+L6,trial,mp:transform:prog:RC:end,transform,prog,RC,end,The tailor was transforming the dress into a gown that had a beaded neckline in two weeks.,The tailor was transforming the dress into a gown that had a beaded neckline for two weeks.,in,for
+L6,trial,mp:unbutton:prog:bare:front,unbutton,prog,bare,front,"For two minutes, the kid was unbuttoning the coat.","In two minutes, the kid was unbuttoning the coat.",for,for
+L6,trial,mp:undress:past:bare:end,undress,past,bare,end,He undressed for two minutes.,He undressed in two minutes.,for,in
+L6,trial,mp:unearth:past:RC:end,unearth,past,RC,end,The police unearthed the corpse that belonged to the young boy in two hours.,The police unearthed the corpse that belonged to the young boy for two hours.,in,in
+L6,trial,mp:unfurl:past:bare:front,unfurl,past,bare,front,"For two weeks, the leaves unfurled.","In two weeks, the leaves unfurled.",for,in
+L6,trial,mp:unload:prog:bare:end,unload,prog,bare,end,The movers were unloading the truck for forty minutes.,The movers were unloading the truck in forty minutes.,for,for
+L6,trial,mp:untangle:prog:RC:end,untangle,prog,RC,end,The kid was untangling the shoelaces that had dirt on them for fifty minutes.,The kid was untangling the shoelaces that had dirt on them in fifty minutes.,for,for
+L6,trial,mp:untie:prog:bare:front,untie,prog,bare,front,"For twenty minutes, he was untying the tight knot.","In twenty minutes, he was untying the tight knot.",for,for
+L6,trial,mp:write:past:bare:end,write,past,bare,end,The author wrote the note for ten minutes.,The author wrote the note in ten minutes.,for,in
+L6,check,mp:applaud:past:bare:end,applaud,past,bare,end,The crowd applauded the singer for five minutes.,The crowd applauded the singer in five minutes.,for,for
+L6,check,mp:chew:past:bare:end,chew,past,bare,end,The kid chewed the gum in two hours.,The kid chewed the gum for two hours.,in,for
+L6,check,mp:hum:past:bare:end,hum,past,bare,end,The chef hummed tunes for two hours.,The chef hummed tunes in two hours.,for,for
+L6,check,mp:jog:past:bare:end,jog,past,bare,end,He jogged in two hours.,He jogged for two hours.,in,for
+L6,check,mp:mutter:past:bare:end,mutter,past,bare,end,The drunk man muttered obscenities for two hours.,The drunk man muttered obscenities in two hours.,for,for

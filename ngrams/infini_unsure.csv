@@ -1,0 +1,19 @@
+lemma,past,cls,fortified,in_frames,obj,frame_in,frame_for,pron_in,pron_for,bare_in,bare_for,n_in,n_for,pct_in,norm,low_count
+patch,patched,accomplishment,0,1,the old car,0,0,19,6,423,226,442,232,0.66,1.3107424669498613,False
+recount,recounted,accomplishment,0,1,the events,0,0,1,0,39,6,40,6,0.87,2.4358730681194207,False
+disperse,dispersed,accomplishment,0,1,the protestors,0,0,0,1,100,119,100,120,0.45,0.48754112171494446,False
+civilize,civilized,accomplishment,0,1,the feral boy,0,0,0,0,15,39,15,39,0.28,-0.24807958140372888,False
+devise,devised,accomplishment,0,1,the brand strategy,0,0,1,0,60,29,61,29,0.68,1.3941481538533624,False
+reap,reaped,accomplishment,0,1,the crops,0,0,0,1,51,2,51,3,0.94,3.233160507931963,False
+knit,knitted,accomplishment,0,1,the sweater,0,0,18,6,150,177,168,183,0.48,0.583174107784514,False
+solve,solved,accomplishment,0,1,the case,37,0,413,30,9609,343,10059,373,0.96,3.9602777967096245,False
+raze,razed,accomplishment,0,1,the ancient trees,0,0,7,0,113,5,120,5,0.96,3.672242226839112,False
+concoct,concocted,accomplishment,0,1,a drink,0,0,1,0,37,2,38,2,0.95,3.233160507931963,False
+remodel,remodeled,accomplishment,0,1,the farmhouse,0,0,1,8,112,40,113,48,0.7,1.512589300754295,False
+build,built,accomplishment,0,1,the palace,0,0,895,80,216684,2529,217579,2609,0.99,5.091427528128761,False
+muster,mustered,accomplishment,0,1,the votes,0,0,0,0,78,54,78,54,0.59,1.0303258177049766,False
+furnish,furnished,accomplishment,0,1,the mansion,0,0,5,2,172,156,177,158,0.53,0.7810904985422797,False
+untangle,untangled,accomplishment,0,1,his shoelaces,0,0,1,0,19,5,20,5,0.8,1.9209741189657943,False
+stack,stacked,accomplishment,0,1,his books,0,0,3,10,113,234,116,244,0.32,-0.07087312527654477,False
+alter,altered,accomplishment,0,0,the trousers,0,0,3,3,318,152,321,155,0.67,1.3929066887652974,False
+grind,ground,activity,0,1,coffee beans,0,1,7,417,7054,16096,7061,16514,0.3,-0.1813296108661322,False

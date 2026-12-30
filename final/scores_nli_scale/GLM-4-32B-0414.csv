@@ -1,0 +1,104 @@
+model,nli_id,lemma,cls,premise,hypothesis,expected,lp_True,lp_False,lp_Unknown,p_True,p_False,p_Unknown,pred,correct,binary_correct
+zai-org/GLM-4-32B-0414,nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,-14.875,-19.4375,-20.0,0.9839,0.0103,0.0059,True,0,0
+zai-org/GLM-4-32B-0414,nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,-16.25,-21.0,-22.0625,0.9885,0.0086,0.003,True,0,0
+zai-org/GLM-4-32B-0414,nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,-16.25,-17.9375,-15.125,0.2345,0.0434,0.7222,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,-15.375,-18.6875,-17.5,0.8652,0.0315,0.1033,True,0,0
+zai-org/GLM-4-32B-0414,nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,-16.25,-20.3125,-19.0,0.925,0.0159,0.0591,True,0,0
+zai-org/GLM-4-32B-0414,nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,-15.875,-19.9375,-19.6875,0.9622,0.0166,0.0213,True,0,0
+zai-org/GLM-4-32B-0414,nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,-16.125,-20.5625,-20.3125,0.9737,0.0115,0.0148,True,0,0
+zai-org/GLM-4-32B-0414,nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,-18.6875,-19.125,-15.75,0.0487,0.0315,0.9198,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,-17.4375,-18.375,-15.625,0.133,0.0521,0.8149,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,-15.625,-17.125,-16.375,0.5898,0.1316,0.2786,True,0,0
+zai-org/GLM-4-32B-0414,nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,-16.625,-17.5,-15.375,0.2038,0.0849,0.7113,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,-16.75,-21.5,-22.5625,0.9885,0.0086,0.003,True,0,0
+zai-org/GLM-4-32B-0414,nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,-15.375,-19.0625,-18.0,0.9112,0.0228,0.066,True,0,0
+zai-org/GLM-4-32B-0414,nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,-16.375,-20.25,-19.8125,0.9498,0.0197,0.0305,True,0,0
+zai-org/GLM-4-32B-0414,nli:eliminate,eliminate,accomplishment,The editor was eliminating the errors.,The editor eliminated the errors.,Unknown,-15.25,-17.875,-16.5,0.7359,0.0533,0.2108,True,0,0
+zai-org/GLM-4-32B-0414,nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,-15.625,-18.5,-16.5,0.6788,0.0383,0.2829,True,0,0
+zai-org/GLM-4-32B-0414,nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,-15.5,-18.625,-17.625,0.8596,0.0378,0.1027,True,0,0
+zai-org/GLM-4-32B-0414,nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,-15.625,-19.5625,-19.5,0.9613,0.0187,0.02,True,0,0
+zai-org/GLM-4-32B-0414,nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,-15.75,-18.3125,-16.125,0.5668,0.0437,0.3895,True,0,0
+zai-org/GLM-4-32B-0414,nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,-15.625,-19.625,-18.875,0.946,0.0173,0.0367,True,0,0
+zai-org/GLM-4-32B-0414,nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,-17.0,-21.625,-22.8125,0.9874,0.0097,0.003,True,0,0
+zai-org/GLM-4-32B-0414,nli:finish,finish,accomplishment,He was finishing his homework.,He finished his homework.,Unknown,-16.25,-18.1875,-15.875,0.3848,0.0554,0.5598,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,-16.125,-18.875,-17.375,0.7405,0.0473,0.2122,True,0,0
+zai-org/GLM-4-32B-0414,nli:memorize,memorize,accomplishment,She was memorizing the poem.,She memorized the poem.,Unknown,-17.1875,-18.6875,-15.625,0.1668,0.0372,0.7959,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,-16.25,-20.0625,-19.125,0.9272,0.0205,0.0523,True,0,0
+zai-org/GLM-4-32B-0414,nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,-15.25,-19.75,-19.625,0.9769,0.0109,0.0123,True,0,0
+zai-org/GLM-4-32B-0414,nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,-16.0,-20.0,-19.6875,0.9585,0.0176,0.024,True,0,0
+zai-org/GLM-4-32B-0414,nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,-15.625,-19.0,-19.5625,0.949,0.0325,0.0185,True,0,0
+zai-org/GLM-4-32B-0414,nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,-16.0,-20.625,-21.0625,0.9841,0.0096,0.0062,True,0,0
+zai-org/GLM-4-32B-0414,nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,-15.125,-18.5625,-17.5,0.8888,0.0286,0.0827,True,0,0
+zai-org/GLM-4-32B-0414,nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,-16.625,-21.125,-21.375,0.9806,0.0109,0.0085,True,0,0
+zai-org/GLM-4-32B-0414,nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,-15.125,-18.1875,-17.0,0.8332,0.039,0.1278,True,0,0
+zai-org/GLM-4-32B-0414,nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,-16.375,-19.875,-18.8125,0.8948,0.027,0.0782,True,0,0
+zai-org/GLM-4-32B-0414,nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,-16.125,-20.875,-21.3125,0.986,0.0085,0.0055,True,0,0
+zai-org/GLM-4-32B-0414,nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,-15.875,-20.0,-20.3125,0.9728,0.0157,0.0115,True,0,0
+zai-org/GLM-4-32B-0414,nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,-16.25,-20.75,-20.4375,0.9744,0.0108,0.0148,True,0,0
+zai-org/GLM-4-32B-0414,nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,-18.625,-19.6875,-16.125,0.0739,0.0255,0.9005,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,-16.625,-20.8125,-21.1875,0.975,0.0148,0.0102,True,0,0
+zai-org/GLM-4-32B-0414,nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,-16.125,-17.8125,-16.0,0.4314,0.0798,0.4888,Unknown,1,1
+zai-org/GLM-4-32B-0414,nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,-15.25,-17.5625,-16.5,0.7218,0.0715,0.2068,True,0,0
+zai-org/GLM-4-32B-0414,nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,-16.5,-20.6875,-20.3125,0.9641,0.0146,0.0213,True,0,0
+zai-org/GLM-4-32B-0414,nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,-15.625,-20.3125,-20.875,0.9857,0.0091,0.0052,True,0,0
+zai-org/GLM-4-32B-0414,nli:unbutton,unbutton,accomplishment,The kid was unbuttoning the coat.,The kid unbuttoned the coat.,Unknown,-16.375,-18.8125,-16.375,0.4791,0.0419,0.4791,True,0,0
+zai-org/GLM-4-32B-0414,nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,-16.5,-20.875,-21.375,0.9802,0.0123,0.0075,True,0,0
+zai-org/GLM-4-32B-0414,nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,-15.375,-20.0,-19.9375,0.9802,0.0096,0.0102,True,0,0
+zai-org/GLM-4-32B-0414,nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,-15.625,-19.5,-19.1875,0.9532,0.0198,0.027,True,0,0
+zai-org/GLM-4-32B-0414,nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,-16.0,-19.5625,-18.375,0.8918,0.0253,0.0829,True,0,0
+zai-org/GLM-4-32B-0414,nli:untangle,untangle,accomplishment,The kid was untangling the shoelaces.,The kid untangled the shoelaces.,Unknown,-15.75,-19.25,-17.5625,0.8379,0.0253,0.1368,True,0,0
+zai-org/GLM-4-32B-0414,nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,-16.0,-19.25,-17.375,0.7742,0.03,0.1958,True,0,0
+zai-org/GLM-4-32B-0414,nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,-16.875,-21.375,-21.625,0.9806,0.0109,0.0085,True,0,0
+zai-org/GLM-4-32B-0414,nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,-16.5,-20.9375,-21.0625,0.9782,0.0116,0.0102,True,1,1
+zai-org/GLM-4-32B-0414,nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,-16.125,-21.375,-22.75,0.9935,0.0052,0.0013,True,1,1
+zai-org/GLM-4-32B-0414,nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,-16.25,-21.375,-22.875,0.9928,0.0059,0.0013,True,1,1
+zai-org/GLM-4-32B-0414,nli:chat,chat,activity,They were chatting.,They chatted.,True,-16.875,-21.5625,-21.875,0.9843,0.0091,0.0066,True,1,1
+zai-org/GLM-4-32B-0414,nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,-16.5,-21.5,-21.75,0.9882,0.0067,0.0052,True,1,1
+zai-org/GLM-4-32B-0414,nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,-15.625,-20.125,-20.4375,0.9811,0.0109,0.008,True,1,1
+zai-org/GLM-4-32B-0414,nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,-15.875,-20.8125,-22.625,0.9917,0.0071,0.0012,True,1,1
+zai-org/GLM-4-32B-0414,nli:dance,dance,activity,She was dancing.,She danced.,True,-17.0,-21.6875,-21.9375,0.9839,0.0091,0.0071,True,1,1
+zai-org/GLM-4-32B-0414,nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,-16.25,-21.4375,-22.375,0.9923,0.0055,0.0022,True,1,1
+zai-org/GLM-4-32B-0414,nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,-15.5,-20.0625,-21.9375,0.9881,0.0103,0.0016,True,1,1
+zai-org/GLM-4-32B-0414,nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,-16.0,-20.875,-22.1875,0.9904,0.0076,0.002,True,1,1
+zai-org/GLM-4-32B-0414,nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,-16.125,-20.8125,-20.5625,0.9794,0.009,0.0116,True,1,1
+zai-org/GLM-4-32B-0414,nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,-16.5,-21.625,-23.5625,0.9932,0.0059,0.0009,True,1,1
+zai-org/GLM-4-32B-0414,nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,-16.75,-21.8125,-24.0,0.993,0.0063,0.0007,True,1,1
+zai-org/GLM-4-32B-0414,nli:gargle,gargle,activity,He was gargling the mouthwash.,He gargled the mouthwash.,True,-15.875,-20.9375,-22.4375,0.9923,0.0063,0.0014,True,1,1
+zai-org/GLM-4-32B-0414,nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,-16.125,-21.125,-22.0625,0.9907,0.0067,0.0026,True,1,1
+zai-org/GLM-4-32B-0414,nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,-16.875,-21.75,-23.3125,0.9908,0.0076,0.0016,True,1,1
+zai-org/GLM-4-32B-0414,nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,-16.125,-20.6875,-21.0,0.9822,0.0103,0.0075,True,1,1
+zai-org/GLM-4-32B-0414,nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,-16.625,-21.8125,-23.25,0.9931,0.0055,0.0013,True,1,1
+zai-org/GLM-4-32B-0414,nli:jog,jog,activity,He was jogging.,He jogged.,True,-17.125,-21.9375,-22.875,0.9888,0.008,0.0031,True,1,1
+zai-org/GLM-4-32B-0414,nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,-16.75,-21.6875,-23.375,0.9916,0.0071,0.0013,True,1,1
+zai-org/GLM-4-32B-0414,nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,-16.125,-20.875,-21.5,0.9869,0.0085,0.0046,True,1,1
+zai-org/GLM-4-32B-0414,nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,-15.875,-19.625,-18.5625,0.9161,0.0215,0.0623,True,1,1
+zai-org/GLM-4-32B-0414,nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,-16.375,-21.25,-22.625,0.9905,0.0076,0.0019,True,1,1
+zai-org/GLM-4-32B-0414,nli:meander,meander,activity,They were meandering around.,They meandered around.,True,-15.875,-20.5625,-21.25,0.9863,0.0091,0.0046,True,1,1
+zai-org/GLM-4-32B-0414,nli:mourn,mourn,activity,She was mourning the lost fortune.,She mourned the lost fortune.,True,-16.0,-21.0625,-22.1875,0.9917,0.0063,0.002,True,1,1
+zai-org/GLM-4-32B-0414,nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,-16.375,-21.75,-23.75,0.9948,0.0046,0.0006,True,1,1
+zai-org/GLM-4-32B-0414,nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,-16.625,-21.5,-24.375,0.992,0.0076,0.0004,True,1,1
+zai-org/GLM-4-32B-0414,nli:pamper,pamper,activity,She was pampering the boss.,She pampered the boss.,True,-17.0,-22.1875,-24.25,0.9937,0.0056,0.0007,True,1,1
+zai-org/GLM-4-32B-0414,nli:pester,pester,activity,She was pestering the neighbor.,She pestered the neighbor.,True,-16.125,-21.25,-23.3125,0.9933,0.0059,0.0008,True,1,1
+zai-org/GLM-4-32B-0414,nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,-16.25,-21.4375,-22.25,0.992,0.0055,0.0025,True,1,1
+zai-org/GLM-4-32B-0414,nli:praise,praise,activity,She was praising the performance.,She praised the performance.,True,-16.5,-21.8125,-24.25,0.9947,0.0049,0.0004,True,1,1
+zai-org/GLM-4-32B-0414,nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,-15.75,-19.75,-18.875,0.9414,0.0172,0.0414,True,1,1
+zai-org/GLM-4-32B-0414,nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,-16.5,-21.8125,-23.5625,0.9942,0.0049,0.0009,True,1,1
+zai-org/GLM-4-32B-0414,nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,-16.0,-20.8125,-20.9375,0.9849,0.008,0.0071,True,1,1
+zai-org/GLM-4-32B-0414,nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,-16.125,-21.0625,-21.875,0.9898,0.0071,0.0032,True,1,1
+zai-org/GLM-4-32B-0414,nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,-16.0,-20.875,-22.0625,0.9901,0.0076,0.0023,True,1,1
+zai-org/GLM-4-32B-0414,nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,-16.5,-21.6875,-23.5625,0.9936,0.0056,0.0009,True,1,1
+zai-org/GLM-4-32B-0414,nli:scrutinize,scrutinize,activity,He was scrutinizing the man.,He scrutinized the man.,True,-16.125,-21.0625,-22.0,0.9901,0.0071,0.0028,True,1,1
+zai-org/GLM-4-32B-0414,nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,-16.25,-21.5625,-23.0,0.9939,0.0049,0.0012,True,1,1
+zai-org/GLM-4-32B-0414,nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,-17.375,-22.625,-24.4375,0.9939,0.0052,0.0009,True,1,1
+zai-org/GLM-4-32B-0414,nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,-16.0,-20.625,-22.25,0.9884,0.0097,0.0019,True,1,1
+zai-org/GLM-4-32B-0414,nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,-16.25,-21.3125,-22.125,0.9909,0.0063,0.0028,True,1,1
+zai-org/GLM-4-32B-0414,nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,-16.25,-21.0,-21.25,0.9848,0.0085,0.0066,True,1,1
+zai-org/GLM-4-32B-0414,nli:surf,surf,activity,He was surfing.,He surfed.,True,-16.875,-21.75,-22.5625,0.9891,0.0076,0.0034,True,1,1
+zai-org/GLM-4-32B-0414,nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,-16.75,-21.625,-22.375,0.9889,0.0076,0.0036,True,1,1
+zai-org/GLM-4-32B-0414,nli:tease,tease,activity,She was teasing the boy.,She teased the boy.,True,-17.0,-21.75,-23.9375,0.9905,0.0086,0.001,True,1,1
+zai-org/GLM-4-32B-0414,nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,-15.625,-20.375,-20.875,0.9863,0.0085,0.0052,True,1,1
+zai-org/GLM-4-32B-0414,nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,-16.375,-21.375,-22.875,0.9918,0.0067,0.0015,True,1,1
+zai-org/GLM-4-32B-0414,nli:work,work,activity,He was working.,He worked.,True,-17.0,-21.6875,-21.625,0.9813,0.009,0.0096,True,1,1
+zai-org/GLM-4-32B-0414,obv_nli:1,,check,The man was reading a newspaper.,The man was reading a newspaper.,True,-15.25,-20.3125,-23.0,0.9933,0.0063,0.0004,True,1,1
+zai-org/GLM-4-32B-0414,obv_nli:2,,check,Two dogs were barking.,Some dogs were barking.,True,-16.625,-22.5,-25.1875,0.997,0.0028,0.0002,True,1,1
+zai-org/GLM-4-32B-0414,obv_nli:3,,check,The door was locked.,The door was not locked.,False,-19.875,-15.25,-22.375,0.0097,0.9895,0.0008,False,1,1

@@ -1,0 +1,22 @@
+# old versions, kept locally only
+old/
+/scores/
+/results/
+
+# raw participant data (IP hashes, timestamps): never commit
+results_prod*.csv
+
+# large or regenerable
+/ngrams/test.conllu
+/results_sweep_h1/
+/logs/
+
+# system and Python clutter
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.zip
+*.tgz

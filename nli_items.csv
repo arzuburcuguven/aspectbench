@@ -1,0 +1,101 @@
+nli_id,lemma,cls,premise,hypothesis,expected,b_version
+nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,B1
+nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,B2
+nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,B3
+nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,B4
+nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,B1
+nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,B2
+nli:unbutton,unbutton,accomplishment,The kid was unbuttoning his coat.,The kid unbuttoned his coat.,Unknown,B3
+nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,B4
+nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,B1
+nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,B2
+nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,B3
+nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,B4
+nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,B1
+nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,B2
+nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,B3
+nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,B4
+nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,B1
+nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,B2
+nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,B3
+nli:muster,muster,accomplishment,The candidate was mustering the votes.,The candidate mustered the votes.,Unknown,B4
+nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,B1
+nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,B2
+nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,B3
+nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,B4
+nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,B1
+nli:knit,knit,accomplishment,Grandma was knitting the sweater.,Grandma knitted the sweater.,Unknown,B2
+nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,B3
+nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,B4
+nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,B1
+nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,B2
+nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,B3
+nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,B4
+nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,B1
+nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,B2
+nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,B3
+nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,B4
+nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,B1
+nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,B2
+nli:disperse,disperse,accomplishment,The police were dispersing the protestors.,The police dispersed the protestors.,Unknown,B3
+nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,B4
+nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,B1
+nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,B2
+nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,B3
+nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,B4
+nli:untangle,untangle,accomplishment,The kid was untangling his shoelaces.,The kid untangled his shoelaces.,Unknown,B1
+nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,B2
+nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,B3
+nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,B4
+nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,B1
+nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,B2
+nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,B4
+nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,B3
+nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,B2
+nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,B1
+nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,B4
+nli:scrutinize,scrutinize,activity,He was scrutinizing his husband.,He scrutinized his husband.,True,B3
+nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,B2
+nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,B1
+nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,B4
+nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,B3
+nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,B2
+nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,B1
+nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,B4
+nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,B3
+nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,B2
+nli:surf,surf,activity,He was surfing.,He surfed.,True,B1
+nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,B4
+nli:gargle,gargle,activity,He was gargling his throat.,He gargled his throat.,True,B3
+nli:pester,pester,activity,She was pestering her mother.,She pestered her mother.,True,B2
+nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,B1
+nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,B4
+nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,B3
+nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,B2
+nli:pamper,pamper,activity,She was pampering her boss.,She pampered her boss.,True,B1
+nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,B4
+nli:dance,dance,activity,She was dancing.,She danced.,True,B3
+nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,B2
+nli:mourn,mourn,activity,She was mourning her lost fortune.,She mourned her lost fortune.,True,B1
+nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,B4
+nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,B3
+nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,B2
+nli:work,work,activity,He was working.,He worked.,True,B1
+nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,B4
+nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,B3
+nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,B2
+nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,B1
+nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,B4
+nli:tease,tease,activity,She was teasing her brother.,She teased her brother.,True,B3
+nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,B2
+nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,B1
+nli:chat,chat,activity,They were chatting.,They chatted.,True,B4
+nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,B3
+nli:meander,meander,activity,They were meandering around.,They meandered around.,True,B2
+nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,B1
+nli:praise,praise,activity,She was praising their performance.,She praised their performance.,True,B4
+nli:jog,jog,activity,He was jogging.,He jogged.,True,B3
+nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,B2
+nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,B1
+nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,B4
+nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,B3

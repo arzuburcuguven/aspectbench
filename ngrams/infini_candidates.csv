@@ -1,0 +1,6 @@
+lemma,past,cls,fortified,in_frames,obj,frame_in,frame_for,pron_in,pron_for,bare_in,bare_for,n_in,n_for,pct_in,norm,low_count
+tame,tamed,accomplishment,0,1,the stallion,0,0,3,1,61,35,64,36,0.64,1.2316805077218387,False
+extricate,extricated,accomplishment,0,1,itself from the trap,0,0,1,0,4,2,5,2,0.71,1.3613583310303714,True
+devise,devised,accomplishment,0,1,the brand strategy,0,0,1,0,60,29,61,29,0.68,1.3941481538533624,False
+muster,mustered,accomplishment,0,1,the votes,0,0,0,0,78,54,78,54,0.59,1.0303258177049766,False
+behead,beheaded,accomplishment,0,1,the pig,0,0,0,0,92,1,92,1,0.99,4.507663463063737,False

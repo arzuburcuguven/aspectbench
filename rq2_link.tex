@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \textit{in}/\textit{for} & \multicolumn{2}{c}{NLI right if \textit{in}/\textit{for}} & \\
+\cmidrule(lr){3-4}
+Model & right & right & wrong & $p$ \\
+\midrule
+Apertus & 43/50 & 37\% & 29\% & 1.000 \\
+DeepSeek & 31/50 & 0\% & 0\% & 1.000 \\
+Qwen & 41/50 & 37\% & 22\% & .699 \\
+GLM & 38/50 & 0\% & 0\% & 1.000 \\
+\midrule
+All & 153/200 & 20\% & 9\% & .079 \\
+\bottomrule
+\end{tabular}
+\caption{Accomplishments: entailment accuracy on the predicates a model gets right vs.\ wrong on the \textit{in}/\textit{for} test. \textit{In}/\textit{for} right: the model prefers \textit{in} in the plain past sentence. NLI right: the model answers \textit{Unknown}. $p$: Fisher's exact test.}
+\label{tab:rq2}
+\end{table}

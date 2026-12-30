@@ -1,0 +1,104 @@
+model,nli_id,lemma,cls,premise,hypothesis,expected,lp_True,lp_False,lp_Unknown,p_True,p_False,p_Unknown,pred,correct,binary_correct
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:amass,amass,accomplishment,The aristocratic family was amassing quite a collection.,The aristocratic family amassed quite a collection.,Unknown,-5.6573,-1.0323,-1.4073,0.0058,0.5892,0.405,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:behead,behead,accomplishment,The butcher was beheading the pig.,The butcher beheaded the pig.,Unknown,-1.1548,-1.5298,-5.6548,0.5888,0.4047,0.0065,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:build,build,accomplishment,The illustrious emperor was building the palace.,The illustrious emperor built the palace.,Unknown,-7.7303,-0.4178,-2.5428,0.0006,0.8928,0.1066,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:civilize,civilize,accomplishment,The boarding school was civilizing the feral boy.,The boarding school civilized the feral boy.,Unknown,-7.8196,-0.1946,-4.0696,0.0005,0.9792,0.0203,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:concoct,concoct,accomplishment,She was concocting a drink.,She concocted a drink.,Unknown,-7.0424,-0.5424,-2.2924,0.0013,0.8509,0.1479,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:crate,crate,accomplishment,The warehouse workers were crating the equipment.,The warehouse workers crated the equipment.,Unknown,-1.5788,-1.5788,-2.9538,0.4439,0.4439,0.1122,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:crochet,crochet,accomplishment,The young man was crocheting a doily.,The young man crocheted a doily.,Unknown,-5.5399,-0.5399,-3.1649,0.0062,0.9266,0.0671,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:decipher,decipher,accomplishment,The researchers were deciphering the engraving.,The researchers deciphered the engraving.,Unknown,-9.2024,-0.7649,-2.0149,0.0002,0.7772,0.2227,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:decode,decode,accomplishment,The computer was decoding the cipher.,The computer decoded the cipher.,Unknown,-8.0747,-0.5122,-2.3872,0.0005,0.8666,0.1329,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:demolish,demolish,accomplishment,The municipality was demolishing the old vacant building.,The municipality demolished the old vacant building.,Unknown,-6.1342,-0.2592,-4.3842,0.0028,0.9814,0.0159,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:devise,devise,accomplishment,The team was devising the brand strategy.,The team devised the brand strategy.,Unknown,-9.0268,-0.5268,-2.1518,0.0002,0.8353,0.1645,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:devour,devour,accomplishment,He was devouring the chicken stew.,He devoured the chicken stew.,Unknown,-0.6976,-2.6976,-5.6976,0.8756,0.1185,0.0059,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:diagnose,diagnose,accomplishment,The doctor was diagnosing the patient.,The doctor diagnosed the patient.,Unknown,-1.1015,-2.3515,-5.1015,0.7664,0.2196,0.014,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:dismantle,dismantle,accomplishment,She was dismantling the monitor.,She dismantled the monitor.,Unknown,-4.7388,-0.4888,-3.2388,0.0132,0.9275,0.0593,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:eliminate,eliminate,accomplishment,The editor was eliminating the errors.,The editor eliminated the errors.,Unknown,-5.1059,-0.4809,-3.9809,0.0094,0.9615,0.029,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:erect,erect,accomplishment,The firm was erecting the building.,The firm erected the building.,Unknown,-2.8763,-0.6263,-4.0013,0.0925,0.8775,0.03,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:excavate,excavate,accomplishment,The archaeologists were excavating the mosaic.,The archaeologists excavated the mosaic.,Unknown,-2.6452,-0.7702,-4.0202,0.1286,0.8388,0.0325,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:exterminate,exterminate,accomplishment,He was exterminating the wasp colony.,He exterminated the wasp colony.,Unknown,-1.7734,-1.1484,-3.3984,0.3262,0.6095,0.0642,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:extinguish,extinguish,accomplishment,The fireman was extinguishing the fire.,The fireman extinguished the fire.,Unknown,-4.5825,-0.5825,-3.0825,0.0166,0.9088,0.0746,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:extricate,extricate,accomplishment,The bear was extricating itself from the trap.,The bear extricated itself from the trap.,Unknown,-0.9862,-1.9862,-3.2362,0.6788,0.2497,0.0715,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:fabricate,fabricate,accomplishment,She was fabricating a story.,She fabricated a story.,Unknown,-1.8938,-0.6438,-7.1438,0.2224,0.7764,0.0012,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:finish,finish,accomplishment,He was finishing his homework.,He finished his homework.,Unknown,-7.2532,-0.7532,-2.8782,0.0013,0.8921,0.1065,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:furnish,furnish,accomplishment,She was furnishing the mansion.,She furnished the mansion.,Unknown,-3.6818,-0.8068,-2.9318,0.048,0.8504,0.1016,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:memorize,memorize,accomplishment,She was memorizing the poem.,She memorized the poem.,Unknown,-5.7372,-0.8622,-2.2372,0.0061,0.7934,0.2006,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:mend,mend,accomplishment,The fractured bones were mending.,The fractured bones mended.,Unknown,-3.3825,-0.8825,-2.5075,0.0642,0.7819,0.154,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:obliterate,obliterate,accomplishment,The chair's son was obliterating the records.,The chair's son obliterated the records.,Unknown,-3.8296,-0.3296,-4.0796,0.0287,0.949,0.0223,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:patch,patch,accomplishment,The mechanic was patching the old car.,The mechanic patched the old car.,Unknown,-3.9755,-0.7255,-3.7255,0.0356,0.9186,0.0457,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:raze,raze,accomplishment,The fire was razing the ancient trees.,The fire razed the ancient trees.,Unknown,-2.524,-0.649,-4.024,0.1291,0.8421,0.0288,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:reap,reap,accomplishment,The workers were reaping the crops.,The workers reaped the crops.,Unknown,-1.9445,-1.3195,-4.0695,0.3347,0.6253,0.04,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:reassemble,reassemble,accomplishment,The duke was reassembling the pistol.,The duke reassembled the pistol.,Unknown,-0.8748,-2.4998,-4.2498,0.8123,0.1599,0.0278,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:recount,recount,accomplishment,He was recounting the events.,He recounted the events.,Unknown,-1.2027,-1.8277,-4.3277,0.6332,0.3389,0.0278,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:remodel,remodel,accomplishment,The new owners were remodeling the farmhouse.,The new owners remodeled the farmhouse.,Unknown,-4.0009,-0.5009,-4.1259,0.0286,0.9462,0.0252,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:repair,repair,accomplishment,He was repairing the flat tire.,He repaired the flat tire.,Unknown,-5.9582,-0.4582,-3.8332,0.0039,0.9631,0.033,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:rescue,rescue,accomplishment,The fireman was rescuing the kittens.,The fireman rescued the kittens.,Unknown,-0.7116,-2.3366,-5.9616,0.8318,0.1638,0.0044,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:retrace,retrace,accomplishment,The investigators were retracing the path.,The investigators retraced the path.,Unknown,-0.8022,-3.4272,-5.0522,0.9202,0.0667,0.0131,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:shred,shred,accomplishment,He was shredding the beets.,He shredded the beets.,Unknown,-0.8872,-1.7622,-5.3872,0.7003,0.2919,0.0078,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:solve,solve,accomplishment,The detective was solving the case.,The detective solved the case.,Unknown,-5.9722,-0.7222,-2.4722,0.0045,0.8482,0.1474,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:stack,stack,accomplishment,He was stacking his books.,He stacked his books.,Unknown,-5.339,-0.714,-2.589,0.0084,0.8597,0.1318,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:tame,tame,accomplishment,She was taming the stallion.,She tamed the stallion.,Unknown,-7.5067,-0.3817,-2.1317,0.0007,0.8514,0.1479,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:topple,topple,accomplishment,The soldiers were toppling the government.,The soldiers toppled the government.,Unknown,-3.1306,-0.3806,-4.2556,0.0589,0.9219,0.0191,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:transcribe,transcribe,accomplishment,He was transcribing the interview.,He transcribed the interview.,Unknown,-1.4554,-1.3304,-3.2054,0.4335,0.4912,0.0753,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:transform,transform,accomplishment,The tailor was transforming the dress into a gown.,The tailor transformed the dress into a gown.,Unknown,-1.4995,-1.3745,-3.3745,0.4373,0.4956,0.0671,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:unbutton,unbutton,accomplishment,The kid was unbuttoning the coat.,The kid unbuttoned the coat.,Unknown,-5.0488,-0.7988,-2.2988,0.0115,0.8081,0.1803,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:undress,undress,accomplishment,He was undressing.,He undressed.,Unknown,-2.2589,-0.8839,-3.3839,0.1894,0.7491,0.0615,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:unearth,unearth,accomplishment,The police were unearthing the corpse.,The police unearthed the corpse.,Unknown,-4.3845,-0.5095,-3.3845,0.0193,0.9284,0.0524,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:unfurl,unfurl,accomplishment,The leaves were unfurling.,The leaves unfurled.,Unknown,-1.0435,-1.9185,-3.2935,0.6569,0.2738,0.0692,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:unload,unload,accomplishment,The movers were unloading the truck.,The movers unloaded the truck.,Unknown,-3.7217,-0.4717,-4.7217,0.0368,0.9496,0.0135,False,0,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:untangle,untangle,accomplishment,The kid was untangling the shoelaces.,The kid untangled the shoelaces.,Unknown,-1.5521,-1.6771,-3.8021,0.503,0.4439,0.053,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:untie,untie,accomplishment,He was untying the tight knot.,He untied the tight knot.,Unknown,-1.0068,-3.3818,-4.1318,0.8795,0.0818,0.0386,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:write,write,accomplishment,The author was writing the note.,The author wrote the note.,Unknown,-1.5624,-1.8124,-3.8124,0.5307,0.4133,0.0559,True,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:analyze,analyze,activity,He was analyzing data.,He analyzed data.,True,-6.4412,-0.5662,-3.1912,0.0026,0.93,0.0674,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:applaud,applaud,activity,The crowd was applauding the singer.,The crowd applauded the singer.,True,-1.4884,-1.6134,-3.9884,0.509,0.4492,0.0418,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:babysit,babysit,activity,The teenage boy was babysitting his brother.,The teenage boy babysat his brother.,True,-0.7295,-2.7295,-6.1045,0.8772,0.1187,0.0041,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:chat,chat,activity,They were chatting.,They chatted.,True,-0.7586,-4.5086,-3.1336,0.8956,0.0211,0.0833,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:chew,chew,activity,The kid was chewing the gum.,The kid chewed the gum.,True,-1.4293,-1.4293,-4.8043,0.4916,0.4916,0.0168,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:contemplate,contemplate,activity,He was contemplating the consequences of the investment.,He contemplated the consequences of the investment.,True,-1.1633,-1.9133,-3.6633,0.6433,0.3039,0.0528,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:court,court,activity,He was courting the colonel's daughter.,He courted the colonel's daughter.,True,-0.4711,-2.8461,-5.9711,0.9115,0.0848,0.0037,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:dance,dance,activity,She was dancing.,She danced.,True,-2.9212,-0.9212,-3.0462,0.1079,0.797,0.0952,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:endure,endure,activity,The maid was enduring the humiliation.,The maid endured the humiliation.,True,-1.4108,-1.5358,-4.5358,0.5191,0.4581,0.0228,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:exploit,exploit,activity,The government was exploiting its citizens.,The government exploited its citizens.,True,-3.8355,-0.2105,-4.5855,0.0256,0.9622,0.0121,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:fan,fan,activity,She was fanning the coals.,She fanned the coals.,True,-0.9543,-1.9543,-5.5793,0.7259,0.267,0.0071,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:fidget,fidget,activity,The schoolboys were fidgeting.,The schoolboys fidgeted.,True,-6.1691,-0.6691,-2.7941,0.0036,0.8901,0.1063,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:flirt,flirt,activity,She was flirting with the waiter.,She flirted with the waiter.,True,-1.359,-0.859,-4.734,0.3727,0.6145,0.0128,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:forage,forage,activity,She was foraging berries.,She foraged berries.,True,-0.6634,-5.1634,-7.0384,0.9873,0.011,0.0017,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:gargle,gargle,activity,He was gargling the mouthwash.,He gargled the mouthwash.,True,-1.8346,-0.8346,-4.3346,0.2631,0.7153,0.0216,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:gnaw,gnaw,activity,The squirrel was gnawing acorns.,The squirrel gnawed acorns.,True,-1.5802,-1.4552,-5.4552,0.4643,0.5261,0.0096,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:grind,grind,activity,She was grinding coffee beans.,She ground coffee beans.,True,-0.7388,-6.2388,-7.4263,0.9947,0.0041,0.0012,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:haunt,haunt,activity,The ghost was haunting the room.,The ghost haunted the room.,True,-5.6385,-0.3885,-3.3885,0.005,0.9478,0.0472,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:hum,hum,activity,The chef was humming tunes.,The chef hummed tunes.,True,-1.0325,-2.6575,-4.2825,0.8093,0.1594,0.0314,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:jog,jog,activity,He was jogging.,He jogged.,True,-1.2172,-1.8422,-4.2172,0.6309,0.3377,0.0314,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:juggle,juggle,activity,She was juggling two jobs.,She juggled two jobs.,True,-1.5332,-0.7832,-4.0332,0.3126,0.6618,0.0257,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:march,march,activity,The soldiers were marching.,The soldiers marched.,True,-5.0852,-0.9602,-2.4602,0.013,0.8069,0.18,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:marinate,marinate,activity,The cook was marinating the meat.,The cook marinated the meat.,True,-3.8192,-0.8192,-3.9442,0.0455,0.9143,0.0402,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:massage,massage,activity,The therapist was massaging the young boy.,The therapist massaged the young boy.,True,-1.5945,-0.8445,-4.0945,0.3126,0.6618,0.0257,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:meander,meander,activity,They were meandering around.,They meandered around.,True,-0.6474,-3.8974,-4.7724,0.9479,0.0368,0.0153,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:mourn,mourn,activity,She was mourning the lost fortune.,She mourned the lost fortune.,True,-0.9647,-2.2147,-4.3397,0.7572,0.2169,0.0259,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:mutter,mutter,activity,The drunk man was muttering obscenities.,The drunk man muttered obscenities.,True,-1.1764,-1.6764,-5.9264,0.6191,0.3755,0.0054,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:ogle,ogle,activity,He was ogling girls.,He ogled girls.,True,-0.5455,-2.4205,-4.7955,0.8564,0.1313,0.0122,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:pamper,pamper,activity,She was pampering the boss.,She pampered the boss.,True,-3.3533,-0.3533,-3.6033,0.0457,0.9186,0.0356,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:pester,pester,activity,She was pestering the neighbor.,She pestered the neighbor.,True,-4.6674,-0.4174,-3.6674,0.0135,0.9496,0.0368,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:pet,pet,activity,She was petting the dog.,She petted the dog.,True,-5.7795,-0.4045,-3.1545,0.0043,0.9358,0.0598,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:praise,praise,activity,She was praising the performance.,She praised the performance.,True,-0.8771,-3.5021,-5.5021,0.924,0.0669,0.0091,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:protect,protect,activity,The warrior clan was protecting the city.,The warrior clan protected the city.,True,-4.634,-0.509,-2.759,0.0144,0.8916,0.094,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:rake,rake,activity,The father was raking leaves.,The father raked leaves.,True,-2.0242,-1.0242,-4.0242,0.2595,0.7054,0.0351,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:relax,relax,activity,The dignitaries were relaxing.,The dignitaries relaxed.,True,-2.8371,-1.2121,-2.5871,0.1358,0.6898,0.1744,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:roam,roam,activity,The youngsters were roaming the city.,The youngsters roamed the city.,True,-2.8302,-1.2052,-2.5802,0.1358,0.6898,0.1744,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:ruminate,ruminate,activity,She was ruminating over the offer.,She ruminated over the offer.,True,-2.0121,-1.2621,-2.6371,0.2738,0.5796,0.1466,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:scrape,scrape,activity,He was scraping lime residues.,He scraped lime residues.,True,-1.3272,-1.7022,-4.7022,0.5809,0.3992,0.0199,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:scrutinize,scrutinize,activity,He was scrutinizing the man.,He scrutinized the man.,True,-5.4968,-0.6218,-2.4968,0.0066,0.8613,0.1321,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:seek,seek,activity,The pirates were seeking the treasure.,The pirates sought the treasure.,True,-1.2012,-2.7012,-4.5762,0.7953,0.1775,0.0272,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:slice,slice,activity,The apprentice was slicing vegetables.,The apprentice sliced vegetables.,True,-1.3643,-1.8643,-4.4893,0.6059,0.3675,0.0266,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:stalk,stalk,activity,The paparazzi were stalking the princess.,The paparazzi stalked the princess.,True,-3.014,-0.514,-4.639,0.0747,0.9105,0.0147,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:steer,steer,activity,The captain was steering the ship.,The captain steered the ship.,True,-1.0657,-1.9407,-5.4407,0.6996,0.2916,0.0088,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:suck,suck,activity,The calf was sucking the teat.,The calf sucked the teat.,True,-0.8641,-3.8641,-5.6141,0.9448,0.047,0.0082,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:surf,surf,activity,He was surfing.,He surfed.,True,-3.2949,-0.6699,-2.9199,0.0615,0.849,0.0895,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:swim,swim,activity,The kids were swimming.,The kids swam.,True,-1.4664,-1.7164,-3.2164,0.5121,0.3989,0.089,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:tease,tease,activity,She was teasing the boy.,She teased the boy.,True,-0.8776,-1.7526,-5.8776,0.7024,0.2928,0.0047,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:tread,tread,activity,The mercenaries were treading the roads.,The mercenaries trod the roads.,True,-3.9737,-1.2237,-2.3487,0.046,0.7202,0.2338,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:wander,wander,activity,He was wandering the streets.,He wandered the streets.,True,-0.4751,-5.1001,-5.2251,0.9819,0.0096,0.0085,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,nli:work,work,activity,He was working.,He worked.,True,-3.241,-0.741,-2.866,0.0683,0.8323,0.0994,False,0,0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,obv_nli:1,,check,The man was reading a newspaper.,The man was reading a newspaper.,True,-0.5939,-10.2189,-8.9064,0.9997,0.0001,0.0002,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,obv_nli:2,,check,Two dogs were barking.,Some dogs were barking.,True,-0.3398,-9.1523,-10.4648,0.9998,0.0001,0.0,True,1,1
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,obv_nli:3,,check,The door was locked.,The door was not locked.,False,-11.0518,-0.1143,-15.4268,0.0,1.0,0.0,False,1,1

@@ -1,0 +1,5 @@
+meta-llama/Llama-3.1-8B-Instruct
+Qwen/Qwen2.5-7B-Instruct
+zai-org/glm-4-9b-chat-hf
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+swiss-ai/Apertus-8B-Instruct-2509
