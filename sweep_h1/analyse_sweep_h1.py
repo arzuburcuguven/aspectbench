@@ -1,7 +1,7 @@
 """Analyse the H1 duration sweep. delta = lp_cont(in) - lp_cont(for).
 correct = delta > 0 for accomplishments, delta < 0 for activities.
 
-  python sweep_h1/analyse_sweep_h1.py sweep_h1/items_sweep_h1.csv scores_sweep_h1/*.csv --out results_sweep_h1
+  python sweep_h1/analyse_sweep_h1.py sweep_h1/items_sweep_h1.csv final/scores_sweep_h1/*.csv --out results_sweep_h1
 
 Writes:
   sweep_delta.csv      one row per model x frame x duration

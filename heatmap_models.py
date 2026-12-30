@@ -1,6 +1,6 @@
 """Heatmaps of in/for accuracy for all models. Same colours and layout as fig_conditions in paper_figs.py.
 
-  python heatmap_models.py items_h1.csv scores_scale --out figs
+  python heatmap_models.py final/items_h1.csv final/scores_scale --out final/figs
 
   fig_heatmap_size   main text: mean accuracy per model size group
   fig_heatmap_all    appendix: every model, grouped by family

@@ -1,31 +1,114 @@
-# H1 in/for pipeline
+# AspectBench
 
-1. **Export** from the notebook: Frames → filter Hypothesis = H1 → Python export → save as `frames_h1.py`.
-2. **Items** (local or HPC):
-   `python make_items.py frames_h1.py --hyp H1 --out items_h1.csv --fronted`
-   Check the WARN lines (empty -ing forms, durations starting with "in").
-3. **Copy to HPC**: `make_items.py score.py analyse.py models.txt run_h1.sbatch items_h1.csv`
-4. **Env once**: `python -m venv ~/venvs/aspect && source ~/venvs/aspect/bin/activate && python -m pip install torch transformers accelerate pandas tabulate`
-   Gated models (Llama, Gemma): accept the licence on Hugging Face, then `huggingface-cli login`.
-5. **Run**: edit `--partition`, `module load` and `--array=0-(N-1)` in `run_h1.sbatch`, then
-   `mkdir -p logs scores && sbatch run_h1.sbatch`
-6. **Analyse**: `python analyse.py items_h1.csv scores/*.csv --out results`
-   (`--metric lp_cont` uses only the critical region; Δ is the same up to tokenisation.)
+Do language models know that *in* and *for* adverbials go with different kinds of events?
 
-Outputs: `results/h1_delta.csv` (one row per pair), `h1_summary.csv` (model × form × cond),
-`h1_summary_form.csv` (model × form), `h1_frames.csv` (frame × model Δ, past only).
+> The fireman rescued the kittens **in** twenty minutes. / … **for** twenty minutes.
 
-## Prolific study sentences
+This repository contains the test sentences, the scores of 30 open-weight language models, and the code
+that scores the models and draws the figures.
 
-The study's sentences (100 frames, 1,600 in/for pairs, 100 entailment items) come from the study folder
-`aspect_pilot/stimuli/`, so the models score exactly what participants see.
+## The two tests
 
-1. **Items**: `python study_items.py ../aspect_pilot/stimuli/mp_pairs.csv --out items_study.csv`
-   (already done; redo only if the study sentences change). Copy `aspect_pilot/stimuli/nli_items.csv` here too.
-2. **Copy to HPC**: `items_study.csv nli_items.csv score_nli.py run_study.sbatch` (plus `score.py models_h1.txt` if not there).
-3. **Run**: `cd ~/aspect && mkdir -p logs/study && sbatch run_study.sbatch`
-   Each model task runs `score.py` on the in/for pairs (`scores_study/`) and `score_nli.py` on the entailment items (`scores_nli/`).
-4. **Analyse in/for**: `python analyse.py items_study.csv scores_study/*.csv --out results_study`
-5. **Entailment**: each `scores_nli/*.csv` has, per item, log p of True / False / Unknown as the first word of the reply
-   (prompt = the participants' instructions and question), the predicted answer, 3-way and yes/no correctness.
-   The summary by class is at the end of the job's `.out` log.
+**1. *In*/*for* minimal pairs** (`items_h1.csv`): 1,600 pairs built from 100 verb frames
+(50 accomplishments, 50 activities). The two sentences of a pair differ only in the preposition.
+A model is correct if it gives the expected preposition the higher log-probability.
+
+| | Past | Progressive |
+|---|---|---|
+| Accomplishment (*rescue the kittens*) | *in* | *for* |
+| Activity | *for* | *for* |
+
+Each frame appears in 16 versions: past or progressive, adverbial at the end or fronted (`_fr`), and four conditions:
+
+| Condition | Example (past, adverbial at the end) |
+|---|---|
+| `bare` | The fireman rescued the kittens in twenty minutes. |
+| `in_pp` | The fireman rescued the kittens in a basket in twenty minutes. |
+| `for_pp` | The fireman rescued the kittens for the grateful family in twenty minutes. |
+| `rc` | The fireman rescued the kittens that were purebred in twenty minutes. |
+
+**2. Entailment** (`nli_items_h1.csv`): 100 items, one per frame. Does the progressive entail the simple past?
+The expected answer is *Unknown* for accomplishments (*was rescuing* does not entail *rescued*) and *True* for activities.
+
+There is also a **duration sweep** (`sweep_h1/`): the bare past sentences with 214 durations, from 1 second to 20 years.
+
+## Quick start: figures from the saved scores
+
+No GPU is needed. Use Python 3.9 or later and run everything from the repository root.
+
+```bash
+git clone https://github.com/arzuburcuguven/aspectbench.git
+cd aspectbench
+python -m venv .venv && source .venv/bin/activate
+pip install pandas numpy scipy matplotlib tabulate
+
+python heatmap_models.py final/items_h1.csv final/scores_scale --out final/figs   # accuracy by condition
+python f1-size.py --data final --out final/figs                                   # macro-F1 by model size
+python final_figs.py --data final --out final/figs                                # entailment and duration sweep
+python corpus_tables.py --data final --corpus ngrams                              # corpus tables (printed)
+```
+
+These commands overwrite the files in `final/figs/`. Use another `--out` folder to keep the originals.
+
+For accuracy tables per model, form and condition:
+
+```bash
+python analyse.py final/items_h1.csv final/scores_scale/*.csv --metric lp_cont --out results
+```
+
+## Score a model yourself
+
+You need PyTorch and Transformers, and in practice a GPU:
+
+```bash
+pip install torch transformers accelerate
+```
+
+Some models, such as Llama, are gated: accept the licence on Hugging Face and log in first.
+Both scripts load the whole model onto one device, so it has to fit in that device's memory.
+
+```bash
+# in/for pairs, for base and instruction-tuned models
+python score.py items_h1.csv --model Qwen/Qwen2.5-7B-Instruct --out my_scores/Qwen2.5-7B-Instruct.csv
+
+# entailment, for chat models only
+python score_nli.py nli_items_h1.csv --model Qwen/Qwen2.5-7B-Instruct --out my_scores_nli/Qwen2.5-7B-Instruct.csv
+
+# accuracy tables for the in/for pairs
+python analyse.py items_h1.csv my_scores/*.csv --metric lp_cont --out my_results
+```
+
+- For the DeepSeek-R1 distills, add `--assistant-prefix '</think>\n\n'` to `score_nli.py`, so that the answer is scored after the thinking block.
+- For the duration sweep, run `score.py` on `sweep_h1/items_sweep_h1.csv`, then `sweep_h1/analyse_sweep_h1.py`.
+- The `.sbatch` files are the SLURM jobs we used. Their paths, conda environment and resources are specific to our cluster, so edit them before use.
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `items_h1.csv`, `nli_items_h1.csv` | The test items (the same files are in `final/`) |
+| `final/scores_scale/` | *In*/*for* scores, 30 models |
+| `final/scores_nli_gen/` | Entailment answers generated by 17 chat models, with two prompts (`ours`, `ma`) |
+| `final/scores_nli_scale/` | Entailment answers of the same 17 models, by log-probability |
+| `final/scores_sweep_h1/` | Duration sweep scores, 5 models |
+| `final/figs/` | Figures, with the numbers behind them in `data_*.csv` |
+| `score.py`, `score_nli.py` | Model scoring |
+| `analyse.py` | Accuracy tables |
+| `heatmap_models.py`, `f1-size.py`, `final_figs.py`, `corpus_tables.py` | Figures and tables |
+| `paper_figs.py` | Shared figure style (imported by the scripts above), and figures for an earlier item set |
+| `make_items.py` | Builds sentence pairs from a list of verb frames |
+| `sweep_h1/` | Items and code for the duration sweep |
+| `ngrams/`, `corpus_stats/` | Corpus counts of *in*/*for* with verbs and durations, from [infini-gram](https://infini-gram.io) |
+| `items_study.csv`, `items_h1_neutral.csv`, `nli_items.csv` | Earlier item sets |
+
+**Score columns** (`final/scores_scale/`, `final/scores_sweep_h1/`): `lp` is the log-probability of the whole sentence in nats,
+`lp_cont` is the part from the adverbial to the end of the sentence, and `ntok` is the number of tokens.
+For fronted adverbials the two are the same. The figures use `lp_cont`.
+
+## What is not included
+
+- **Raw answers from the human study**, to protect participants. `final/figs/data_human_people.csv` has the aggregated results.
+  The human figures (`fig_human*`) cannot be redrawn without the raw file.
+- **The script that generated `final/scores_nli_gen/`.** `score_nli.py` produces the log-probability version instead.
+- **The exact frame list behind `items_h1.csv`.** The frame files here (`frames_h1.py`, `aspect_frames*.txt`) are earlier versions
+  and give different items, so use `items_h1.csv` directly.

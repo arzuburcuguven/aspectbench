@@ -20,3 +20,7 @@ venv/
 .env
 *.zip
 *.tgz
+
+# earlier scores and results: only final/ is published
+/scores_*/
+/results_study/
